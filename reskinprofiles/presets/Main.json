@@ -1,0 +1,509 @@
+{
+  "presetName": "Main",
+  "presetFormatVersion": 1,
+  "teamScoped": null,
+  "dependencies": [
+    {
+      "packId": "Miami-Jersey",
+      "workshopId": 3584769152,
+      "name": "Miami Jersey"
+    },
+    {
+      "packId": "skys-reskins",
+      "workshopId": 3638120869,
+      "name": "Sky's Reskins"
+    },
+    {
+      "packId": "stellarics-reskins",
+      "workshopId": 3557657415,
+      "name": "Stellaric's Reskins"
+    },
+    {
+      "packId": "toasters-reskins",
+      "workshopId": 3498476517,
+      "name": "Toaster's Reskins"
+    }
+  ],
+  "fields": {
+    "blueTeamColor": {
+      "r": 0.0,
+      "g": 0.65882355,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueTeamColorEnabled": true,
+    "blueTeamName": "Blue",
+    "blueSkaterGroin": {
+      "packId": "Miami-Jersey",
+      "entryName": "Miami_Christmas_Pants",
+      "reskinType": "jersey_groin",
+      "workshopId": 3584769152
+    },
+    "blueSkaterTorso": {
+      "packId": "Miami-Jersey",
+      "entryName": "Miami_Christmas_Jersey",
+      "reskinType": "jersey_torso",
+      "workshopId": 3584769152
+    },
+    "blueSkaterHelmet": null,
+    "blueSkaterHelmetColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "blueSkaterLetteringColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueSkaterNumberOutlineColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueSkaterNumberOutlineWidth": 0.0,
+    "blueSkaterBladeTape": {
+      "packId": "skys-reskins",
+      "entryName": "Butterfly Black",
+      "reskinType": "tape_attacker_blade",
+      "workshopId": 3638120869
+    },
+    "blueSkaterBladeTapeColor": {
+      "r": 0.5568628,
+      "g": 0.5764706,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueSkaterBladeTapeMode": "Unchanged",
+    "stickAttackerBluePersonal": null,
+    "blueSkaterShaftTape": null,
+    "blueSkaterShaftTapeColor": {
+      "r": 0.6627451,
+      "g": 0.5764706,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueSkaterShaftTapeMode": "Unchanged",
+    "stickAttackerBlue": null,
+    "blueGoalieGroin": null,
+    "blueGoalieTorso": null,
+    "blueGoalieHelmet": null,
+    "blueGoalieHelmetColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "blueGoalieCageColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "blueLegPadLeft": null,
+    "blueGoalieMask": null,
+    "blueGoalieMaskColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueLegPadDefaultColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueLegPadRight": null,
+    "blueGoalieLetteringColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "blueGoalieNumberOutlineColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "blueGoalieNumberOutlineWidth": 0.281,
+    "blueGoalieBladeTape": null,
+    "blueGoalieBladeTapeColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "blueGoalieBladeTapeMode": "RGB",
+    "stickGoalieBluePersonal": null,
+    "blueGoalieShaftTape": null,
+    "blueGoalieShaftTapeColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "blueGoalieShaftTapeMode": "RGB",
+    "stickGoalieBlue": null,
+    "redTeamColor": {
+      "r": 0.82,
+      "g": 0.2,
+      "b": 0.2,
+      "a": 1.0
+    },
+    "redTeamColorEnabled": false,
+    "redTeamName": "Red",
+    "redSkaterGroin": {
+      "packId": "Miami-Jersey",
+      "entryName": "Souleyes_Home_Groin",
+      "reskinType": "jersey_groin",
+      "workshopId": 3584769152
+    },
+    "redSkaterTorso": {
+      "packId": "Miami-Jersey",
+      "entryName": "Souleyes_Home_Torso",
+      "reskinType": "jersey_torso",
+      "workshopId": 3584769152
+    },
+    "redSkaterHelmet": null,
+    "redSkaterHelmetColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "redSkaterLetteringColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "redSkaterNumberOutlineColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "redSkaterNumberOutlineWidth": 0.281,
+    "redSkaterBladeTape": {
+      "packId": "skys-reskins",
+      "entryName": "Butterfly Black",
+      "reskinType": "tape_attacker_blade",
+      "workshopId": 3638120869
+    },
+    "redSkaterBladeTapeColor": {
+      "r": 0.6627451,
+      "g": 0.5764706,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "redSkaterBladeTapeMode": "Unchanged",
+    "stickAttackerRedPersonal": null,
+    "redSkaterShaftTape": null,
+    "redSkaterShaftTapeColor": {
+      "r": 0.6627451,
+      "g": 0.5764706,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "redSkaterShaftTapeMode": "Unchanged",
+    "stickAttackerRed": null,
+    "redGoalieGroin": null,
+    "redGoalieTorso": null,
+    "redGoalieHelmet": null,
+    "redGoalieHelmetColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "redGoalieCageColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "redLegPadLeft": null,
+    "redGoalieMask": null,
+    "redGoalieMaskColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "redLegPadDefaultColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "redLegPadRight": null,
+    "redGoalieLetteringColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "redGoalieNumberOutlineColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "redGoalieNumberOutlineWidth": 0.281,
+    "redGoalieBladeTape": null,
+    "redGoalieBladeTapeColor": {
+      "r": 0.819607854,
+      "g": 0.2,
+      "b": 0.2,
+      "a": 1.0
+    },
+    "redGoalieBladeTapeMode": "Unchanged",
+    "stickGoalieRedPersonal": null,
+    "redGoalieShaftTape": null,
+    "redGoalieShaftTapeColor": {
+      "r": 0.819607854,
+      "g": 0.2,
+      "b": 0.2,
+      "a": 1.0
+    },
+    "redGoalieShaftTapeMode": "Unchanged",
+    "stickGoalieRed": null,
+    "boardsBorderBottomColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "boardsBorderTopColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "boardsMiddleColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "crowdEnabled": false,
+    "fullArenaBundle": "",
+    "fullArenaEnabled": false,
+    "fullArenaPrefab": "Arena",
+    "fullArenaWorkshopId": "",
+    "glassEnabled": false,
+    "glassSmoothness": 0.0,
+    "hangarEnabled": false,
+    "ice": {
+      "packId": "stellarics-reskins",
+      "entryName": "Classic Remaster",
+      "reskinType": "rink_ice",
+      "workshopId": 3557657415
+    },
+    "iceSmoothness": 0.0,
+    "net": {
+      "packId": "toasters-reskins",
+      "entryName": "Black netting",
+      "reskinType": "net",
+      "workshopId": 3498476517
+    },
+    "pillarsColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "scoreboardEnabled": false,
+    "spectatorDensity": 0.0,
+    "puckList": [
+      {
+        "packId": "toasters-reskins",
+        "entryName": "Callisto / Redux Puck",
+        "reskinType": "puck",
+        "workshopId": 3498476517
+      }
+    ],
+    "skyboxAtmosphereThickness": 1.0,
+    "skyboxExposure": 1.3,
+    "skyboxGroundColor": {
+      "r": 0.369,
+      "g": 0.349,
+      "b": 0.341,
+      "a": 1.0
+    },
+    "skyboxSkyTint": {
+      "r": 0.5,
+      "g": 0.5,
+      "b": 0.5,
+      "a": 1.0
+    },
+    "skyboxSunDisk": 1.0,
+    "skyboxSunSize": 0.04,
+    "skyboxSunSizeConvergence": 5.0,
+    "puckFXElevationIndicatorColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "puckFXOutlineColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "puckFXOutlineKernelSize": 1,
+    "puckFXSilhouetteColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "puckFXTrailColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "puckFXTrailEnabled": false,
+    "puckFXTrailEndAlpha": 1.0,
+    "puckFXTrailEndWidth": 0.0,
+    "puckFXTrailLifetime": 0.6,
+    "puckFXTrailStartAlpha": 0.0,
+    "puckFXTrailStartWidth": 0.1,
+    "puckFXVerticalityLineColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 0.8
+    },
+    "puckFXVerticalityLineEndAlpha": 1.0,
+    "puckFXVerticalityLineStartAlpha": 0.5,
+    "puckShrinkViewmodel": true
+  },
+  "FieldIds": [
+    "blueTeamColor",
+    "blueTeamColorEnabled",
+    "blueTeamName",
+    "blueSkaterGroin",
+    "blueSkaterTorso",
+    "blueSkaterHelmet",
+    "blueSkaterHelmetColor",
+    "blueSkaterLetteringColor",
+    "blueSkaterNumberOutlineColor",
+    "blueSkaterNumberOutlineWidth",
+    "blueSkaterBladeTape",
+    "blueSkaterBladeTapeColor",
+    "blueSkaterBladeTapeMode",
+    "stickAttackerBluePersonal",
+    "blueSkaterShaftTape",
+    "blueSkaterShaftTapeColor",
+    "blueSkaterShaftTapeMode",
+    "stickAttackerBlue",
+    "blueGoalieGroin",
+    "blueGoalieTorso",
+    "blueGoalieHelmet",
+    "blueGoalieHelmetColor",
+    "blueGoalieCageColor",
+    "blueLegPadLeft",
+    "blueGoalieMask",
+    "blueGoalieMaskColor",
+    "blueLegPadDefaultColor",
+    "blueLegPadRight",
+    "blueGoalieLetteringColor",
+    "blueGoalieNumberOutlineColor",
+    "blueGoalieNumberOutlineWidth",
+    "blueGoalieBladeTape",
+    "blueGoalieBladeTapeColor",
+    "blueGoalieBladeTapeMode",
+    "stickGoalieBluePersonal",
+    "blueGoalieShaftTape",
+    "blueGoalieShaftTapeColor",
+    "blueGoalieShaftTapeMode",
+    "stickGoalieBlue",
+    "redTeamColor",
+    "redTeamColorEnabled",
+    "redTeamName",
+    "redSkaterGroin",
+    "redSkaterTorso",
+    "redSkaterHelmet",
+    "redSkaterHelmetColor",
+    "redSkaterLetteringColor",
+    "redSkaterNumberOutlineColor",
+    "redSkaterNumberOutlineWidth",
+    "redSkaterBladeTape",
+    "redSkaterBladeTapeColor",
+    "redSkaterBladeTapeMode",
+    "stickAttackerRedPersonal",
+    "redSkaterShaftTape",
+    "redSkaterShaftTapeColor",
+    "redSkaterShaftTapeMode",
+    "stickAttackerRed",
+    "redGoalieGroin",
+    "redGoalieTorso",
+    "redGoalieHelmet",
+    "redGoalieHelmetColor",
+    "redGoalieCageColor",
+    "redLegPadLeft",
+    "redGoalieMask",
+    "redGoalieMaskColor",
+    "redLegPadDefaultColor",
+    "redLegPadRight",
+    "redGoalieLetteringColor",
+    "redGoalieNumberOutlineColor",
+    "redGoalieNumberOutlineWidth",
+    "redGoalieBladeTape",
+    "redGoalieBladeTapeColor",
+    "redGoalieBladeTapeMode",
+    "stickGoalieRedPersonal",
+    "redGoalieShaftTape",
+    "redGoalieShaftTapeColor",
+    "redGoalieShaftTapeMode",
+    "stickGoalieRed",
+    "boardsBorderBottomColor",
+    "boardsBorderTopColor",
+    "boardsMiddleColor",
+    "crowdEnabled",
+    "fullArenaBundle",
+    "fullArenaEnabled",
+    "fullArenaPrefab",
+    "fullArenaWorkshopId",
+    "glassEnabled",
+    "glassSmoothness",
+    "hangarEnabled",
+    "ice",
+    "iceSmoothness",
+    "net",
+    "pillarsColor",
+    "scoreboardEnabled",
+    "spectatorDensity",
+    "puckList",
+    "skyboxAtmosphereThickness",
+    "skyboxExposure",
+    "skyboxGroundColor",
+    "skyboxSkyTint",
+    "skyboxSunDisk",
+    "skyboxSunSize",
+    "skyboxSunSizeConvergence",
+    "puckFXElevationIndicatorColor",
+    "puckFXOutlineColor",
+    "puckFXOutlineKernelSize",
+    "puckFXSilhouetteColor",
+    "puckFXTrailColor",
+    "puckFXTrailEnabled",
+    "puckFXTrailEndAlpha",
+    "puckFXTrailEndWidth",
+    "puckFXTrailLifetime",
+    "puckFXTrailStartAlpha",
+    "puckFXTrailStartWidth",
+    "puckFXVerticalityLineColor",
+    "puckFXVerticalityLineEndAlpha",
+    "puckFXVerticalityLineStartAlpha",
+    "puckShrinkViewmodel"
+  ]
+}

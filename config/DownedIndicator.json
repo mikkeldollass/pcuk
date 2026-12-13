@@ -1,0 +1,10 @@
+{
+  "RedTeamRedValue": 0,
+  "RedTeamGreenValue": 1,
+  "RedTeamBlueValue": 0,
+  "BlueTeamRedValue": 0,
+  "BlueTeamGreenValue": 1,
+  "BlueTeamBlueValue": 0,
+  "Thickness": 2,
+  "Width": 8
+}

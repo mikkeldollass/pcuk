@@ -1,0 +1,22 @@
+{
+  "_comment": "Per-team in-game cosmetics for PPHL teams. Keyed by team ABBR (see standings.json). 'nickname' becomes a second free chat tag (alongside the abbr); 'emoji' is the team's free scoreboard icon. Every player on the team's roster can pick these regardless of donor tier. The tag COLOR comes from the team's standings.json color (primary) / color_alt. Edit freely; unknown abbrs are ignored, missing teams just get no nickname/emoji.",
+  "BUF":  { "nickname": "Forge",        "emoji": "🦬" },
+  "SSL":  { "nickname": "Locomotive",   "emoji": "🚂" },
+  "LOCO": { "nickname": "Locomotive",   "emoji": "🚂" },
+  "MAD":  { "nickname": "Muskies",      "emoji": "🐟" },
+  "UTA":  { "nickname": "Uncs",         "emoji": "🧔" },
+  "RRF":  { "nickname": "Rain Frogs",   "emoji": "🐸" },
+  "MCF":  { "nickname": "Falcons",      "emoji": "🪽" },
+  "WND":  { "nickname": "Rose",         "emoji": "🌹" },
+  "TRV":  { "nickname": "Voyageurs",    "emoji": "🚢" },
+  "ATL":  { "nickname": "Hellcats",     "emoji": "😼" },
+  "ZCO":  { "nickname": "Cookies",      "emoji": "🍪" },
+  "REG":  { "nickname": "Crown",        "emoji": "⚜️" },
+  "BAG":  { "nickname": "Airbags",      "emoji": "🎈" },
+  "MIL":  { "nickname": "Maidens",      "emoji": "🍺" },
+  "WPG":  { "nickname": "Lodestars",    "emoji": "🌠" },
+  "TUL":  { "nickname": "Twisters",     "emoji": "🌪️" },
+  "BĔN":  { "nickname": "Baked Beans",  "emoji": "🫘" },
+  "BPH":  { "nickname": "Hounds",       "emoji": "🐶" },
+  "SFT":  { "nickname": "Thunderbirds", "emoji": "🛩️" }
+}

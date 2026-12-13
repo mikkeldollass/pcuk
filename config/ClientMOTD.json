@@ -1,0 +1,10 @@
+{
+    "volume": 0.5,
+    "muted": false,
+    "screens_disabled": false,
+    "zoom": 1.0,
+    "trusted_sites": [],
+    "opted_out": true,
+    "webview_enabled": false,
+    "webview_crash_count": 0
+}

@@ -1,0 +1,336 @@
+{
+  "stickAttackerBlueRef": null,
+  "stickAttackerBluePersonalRef": null,
+  "stickAttackerRedRef": null,
+  "stickAttackerRedPersonalRef": null,
+  "stickGoalieBlueRef": null,
+  "stickGoalieBluePersonalRef": null,
+  "stickGoalieRedRef": null,
+  "stickGoalieRedPersonalRef": null,
+  "blueGoalieHelmetRef": null,
+  "redGoalieHelmetRef": null,
+  "blueSkaterTorsoRef": null,
+  "blueSkaterGroinRef": null,
+  "blueGoalieTorsoRef": null,
+  "blueGoalieGroinRef": null,
+  "redSkaterTorsoRef": null,
+  "redSkaterGroinRef": null,
+  "redGoalieTorsoRef": null,
+  "redGoalieGroinRef": null,
+  "blueLegPadLeftRef": null,
+  "blueLegPadRightRef": null,
+  "redLegPadLeftRef": {
+    "packId": "Miami-Jersey",
+    "entryName": "Marlboro_Pad",
+    "workshopId": 3584769152
+  },
+  "redLegPadRightRef": {
+    "packId": "Miami-Jersey",
+    "entryName": "Marlboro_Pad",
+    "workshopId": 3584769152
+  },
+  "blueLegPadDefaultColor": {
+    "r": 0.151,
+    "g": 0.151,
+    "b": 0.151,
+    "a": 1.0
+  },
+  "redLegPadDefaultColor": {
+    "r": 1.0,
+    "g": 0.151,
+    "b": 0.151,
+    "a": 1.0
+  },
+  "blueGoalieHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieHelmetColor": {
+    "r": 0.819607854,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieMaskRef": null,
+  "redGoalieMaskRef": null,
+  "blueGoalieMaskColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieMaskColor": {
+    "r": 1.0,
+    "g": 0.152941182,
+    "b": 0.156862751,
+    "a": 1.0
+  },
+  "blueGoalieCageColor": {
+    "r": 0.708,
+    "g": 0.708,
+    "b": 0.708,
+    "a": 1.0
+  },
+  "redGoalieCageColor": {
+    "r": 1.0,
+    "g": 0.192156866,
+    "b": 0.196078435,
+    "a": 1.0
+  },
+  "blueSkaterHelmetRef": null,
+  "redSkaterHelmetRef": null,
+  "blueSkaterHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redSkaterHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueSkaterLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redSkaterLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueGoalieLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redGoalieLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueSkaterNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redSkaterNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueSkaterNumberOutlineWidth": 0.281,
+  "redSkaterNumberOutlineWidth": 0.281,
+  "blueGoalieNumberOutlineWidth": 0.281,
+  "redGoalieNumberOutlineWidth": 0.281,
+  "fullArenaEnabled": false,
+  "fullArenaBundle": "",
+  "fullArenaPrefab": "Arena",
+  "fullArenaWorkshopId": "",
+  "crowdEnabled": true,
+  "scoreboardEnabled": false,
+  "glassEnabled": true,
+  "hangarEnabled": true,
+  "iceRef": null,
+  "iceSmoothness": 0.858,
+  "glassSmoothness": 0.0,
+  "pillarsColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "spectatorDensity": 0.367,
+  "boardsBorderTopColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "boardsMiddleColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "boardsBorderBottomColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "netRef": {
+    "packId": "toasters-reskins",
+    "entryName": "Black netting",
+    "workshopId": 3498476517
+  },
+  "blueSkaterBladeTapeMode": "Unchanged",
+  "blueSkaterBladeTapeRef": {
+    "packId": "skys-reskins",
+    "entryName": "Butterfly Black",
+    "workshopId": 3638120869
+  },
+  "blueSkaterBladeTapeColor": {
+    "r": 0.5568628,
+    "g": 0.5764706,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueSkaterShaftTapeMode": "Unchanged",
+  "blueSkaterShaftTapeRef": null,
+  "blueSkaterShaftTapeColor": {
+    "r": 0.807843149,
+    "g": 0.807843149,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieBladeTapeMode": "RGB",
+  "blueGoalieBladeTapeRef": null,
+  "blueGoalieBladeTapeColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieShaftTapeMode": "RGB",
+  "blueGoalieShaftTapeRef": null,
+  "blueGoalieShaftTapeColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redSkaterBladeTapeMode": "Unchanged",
+  "redSkaterBladeTapeRef": {
+    "packId": "skys-reskins",
+    "entryName": "Butterfly Black",
+    "workshopId": 3638120869
+  },
+  "redSkaterBladeTapeColor": {
+    "r": 0.5568628,
+    "g": 0.5764706,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redSkaterShaftTapeMode": "Unchanged",
+  "redSkaterShaftTapeRef": null,
+  "redSkaterShaftTapeColor": {
+    "r": 0.807843149,
+    "g": 0.807843149,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieBladeTapeMode": "RGB",
+  "redGoalieBladeTapeRef": null,
+  "redGoalieBladeTapeColor": {
+    "r": 0.819607854,
+    "g": 0.2,
+    "b": 0.2,
+    "a": 1.0
+  },
+  "redGoalieShaftTapeMode": "RGB",
+  "redGoalieShaftTapeRef": null,
+  "redGoalieShaftTapeColor": {
+    "r": 0.819607854,
+    "g": 0.2,
+    "b": 0.2,
+    "a": 1.0
+  },
+  "puckRef": null,
+  "puckListRef": [],
+  "teamColorsEnabled": null,
+  "blueTeamColorEnabled": true,
+  "redTeamColorEnabled": false,
+  "blueTeamColor": {
+    "r": 0.0,
+    "g": 0.5294118,
+    "b": 0.965,
+    "a": 1.0
+  },
+  "redTeamColor": {
+    "r": 0.82,
+    "g": 0.2,
+    "b": 0.2,
+    "a": 1.0
+  },
+  "blueTeamName": "Blue",
+  "redTeamName": "Red",
+  "skyboxAtmosphereThickness": 1.0,
+  "skyboxExposure": 1.3,
+  "skyboxSunDisk": 1.0,
+  "skyboxSunSize": 0.04,
+  "skyboxSunSizeConvergence": 5.0,
+  "skyboxGroundColor": {
+    "r": 0.369,
+    "g": 0.349,
+    "b": 0.341,
+    "a": 1.0
+  },
+  "skyboxSkyTint": {
+    "r": 0.5,
+    "g": 0.5,
+    "b": 0.5,
+    "a": 1.0
+  },
+  "puckFXOutlineColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "puckFXOutlineKernelSize": 1,
+  "puckFXElevationIndicatorColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "puckFXVerticalityLineColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.8
+  },
+  "puckFXVerticalityLineStartAlpha": 0.5,
+  "puckFXVerticalityLineEndAlpha": 1.0,
+  "puckFXTrailEnabled": false,
+  "puckFXTrailColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "puckFXTrailStartWidth": 0.1,
+  "puckFXTrailEndWidth": 0.0,
+  "puckFXTrailLifetime": 0.6,
+  "puckFXTrailStartAlpha": 0.0,
+  "puckFXTrailEndAlpha": 1.0,
+  "puckFXSilhouetteColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  }
+}

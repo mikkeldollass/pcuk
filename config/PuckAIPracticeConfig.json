@@ -1,0 +1,9 @@
+{
+  "StartWithBlueGoalie": true,
+  "StartWithRedGoalie": true,
+  "RedGoalieDefaultDifficulty": 1,
+  "BlueGoalieDefaultDifficulty": 1,
+  "IsServer": true,
+  "ScenarioRestartKey": "G",
+  "RandomizeBotAppearance": true
+}

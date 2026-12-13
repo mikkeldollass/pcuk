@@ -1,0 +1,100 @@
+{
+  "Text": [],
+  "Voice": [],
+  "VoiceVolumePercent": {},
+  "SavedPlayers": [],
+  "BlockedPlayers": [],
+  "RecentPlayers": [
+    {
+      "steamId": "76561199834998265",
+      "playerName": "hornyronaldo",
+      "playerNumber": "7",
+      "profileUrl": "https://steamcommunity.com/profiles/76561199834998265",
+      "notes": "",
+      "dateAdded": "2026-10-31T13:05:48.8381853+01:00",
+      "lastSeen": "2026-10-31T13:05:54.1124269+01:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561199524578334",
+      "playerName": "Loid",
+      "playerNumber": "15",
+      "profileUrl": "https://steamcommunity.com/profiles/76561199524578334",
+      "notes": "",
+      "dateAdded": "2026-10-31T13:03:10.4114567+01:00",
+      "lastSeen": "2026-10-31T13:03:13.9677732+01:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561199815724848",
+      "playerName": "SlappyMcShot",
+      "playerNumber": "2",
+      "profileUrl": "https://steamcommunity.com/profiles/76561199815724848",
+      "notes": "",
+      "dateAdded": "2026-10-31T13:02:34.2521745+01:00",
+      "lastSeen": "2026-10-31T13:02:36.603474+01:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561198746713571",
+      "playerName": "Ishak",
+      "playerNumber": "69",
+      "profileUrl": "https://steamcommunity.com/profiles/76561198746713571",
+      "notes": "",
+      "dateAdded": "2026-10-31T13:02:34.2506631+01:00",
+      "lastSeen": "2026-10-31T13:02:36.603474+01:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561198420242256",
+      "playerName": "chapman",
+      "playerNumber": "55",
+      "profileUrl": "https://steamcommunity.com/profiles/76561198420242256",
+      "notes": "",
+      "dateAdded": "2026-10-31T13:02:34.2481223+01:00",
+      "lastSeen": "2026-10-31T13:02:36.603474+01:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561199002493053",
+      "playerName": "🦴 brdn",
+      "playerNumber": "33",
+      "profileUrl": "https://steamcommunity.com/profiles/76561199002493053",
+      "notes": "",
+      "dateAdded": "2026-10-31T13:02:34.23339+01:00",
+      "lastSeen": "2026-10-31T13:02:36.603474+01:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561198098513687",
+      "playerName": "ÅKE",
+      "playerNumber": "14",
+      "profileUrl": "https://steamcommunity.com/profiles/76561198098513687",
+      "notes": "",
+      "dateAdded": "2026-10-24T12:36:49.3946072+02:00",
+      "lastSeen": "2026-10-24T12:36:49.4523305+02:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    },
+    {
+      "steamId": "76561199030061296",
+      "playerName": "dillas",
+      "playerNumber": "8",
+      "profileUrl": "https://steamcommunity.com/profiles/76561199030061296",
+      "notes": "",
+      "dateAdded": "2026-10-24T11:20:41.9174457+02:00",
+      "lastSeen": "2026-10-24T11:20:41.9174457+02:00",
+      "lastServerSeen": "<b><color=#008000ff>poncepuck.net MiniGames</color></b> | <b><color=purple>Heatseaker</color></b> | <color=red>NY</color>"
+    },
+    {
+      "steamId": "76561198695292098",
+      "playerName": "💚 mat",
+      "playerNumber": "70",
+      "profileUrl": "https://steamcommunity.com/profiles/76561198695292098",
+      "notes": "",
+      "dateAdded": "2026-10-24T11:20:12.5653318+02:00",
+      "lastSeen": "2026-10-24T11:20:15.1993427+02:00",
+      "lastServerSeen": "<b><#008000ff>poncepuck.net Practice #1</color></b> | <b><color=purple>Training</color></b> | <color=red>FFM</color>"
+    }
+  ],
+  "Version": 10
+}

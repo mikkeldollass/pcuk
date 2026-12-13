@@ -1,0 +1,416 @@
+{
+  "QuickChatLength": 3,
+  "BindingQuickchat6": "\u003Ckeyboard\u003E/6",
+  "BindingQuickchat7": "\u003Ckeyboard\u003E/7",
+  "BindingQuickchat8": "\u003Ckeyboard\u003E/8",
+  "BindingQuickchat9": "\u003Ckeyboard\u003E/9",
+  "BindingQuickchat0": "\u003Ckeyboard\u003E/0",
+  "QuickChatMenu6": true,
+  "QuickChatMenu7": true,
+  "QuickChatMenu8": true,
+  "QuickChatMenu9": true,
+  "QuickChatMenu0": true,
+  "ShowCategoryNames": true,
+  "quickChatSettings": [
+    {
+      "index": 4,
+      "visibility": 1
+    },
+    {
+      "index": 19,
+      "visibility": 1
+    },
+    {
+      "index": 11,
+      "visibility": 1
+    },
+    {
+      "index": 81,
+      "visibility": 1
+    },
+    {
+      "index": 62,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 4,
+      "visibility": 0
+    },
+    {
+      "index": 5,
+      "visibility": 0
+    },
+    {
+      "index": 6,
+      "visibility": 0
+    },
+    {
+      "index": 7,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 8,
+      "visibility": 0
+    },
+    {
+      "index": 9,
+      "visibility": 0
+    },
+    {
+      "index": 10,
+      "visibility": 0
+    },
+    {
+      "index": 11,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 12,
+      "visibility": 0
+    },
+    {
+      "index": 13,
+      "visibility": 0
+    },
+    {
+      "index": 14,
+      "visibility": 0
+    },
+    {
+      "index": 15,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 104,
+      "visibility": 0
+    },
+    {
+      "index": 105,
+      "visibility": 0
+    },
+    {
+      "index": 106,
+      "visibility": 0
+    },
+    {
+      "index": 107,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 16,
+      "visibility": 0
+    },
+    {
+      "index": 19,
+      "visibility": 0
+    },
+    {
+      "index": 21,
+      "visibility": 0
+    },
+    {
+      "index": 22,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 58,
+      "visibility": 0
+    },
+    {
+      "index": 61,
+      "visibility": 0
+    },
+    {
+      "index": 30,
+      "visibility": 0
+    },
+    {
+      "index": 28,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 40,
+      "visibility": 1
+    },
+    {
+      "index": 41,
+      "visibility": 1
+    },
+    {
+      "index": 46,
+      "visibility": 1
+    },
+    {
+      "index": 45,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 51,
+      "visibility": 0
+    },
+    {
+      "index": 37,
+      "visibility": 0
+    },
+    {
+      "index": 35,
+      "visibility": 0
+    },
+    {
+      "index": 34,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 57,
+      "visibility": 0
+    },
+    {
+      "index": 56,
+      "visibility": 0
+    },
+    {
+      "index": 17,
+      "visibility": 0
+    },
+    {
+      "index": 18,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    },
+    {
+      "index": 108,
+      "visibility": 0
+    }
+  ]
+}

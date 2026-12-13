@@ -1,0 +1,18 @@
+{
+  "name": "Colored Team Sticks",
+  "unique-id": "dillas-pack",
+  "version": "1.0.0",
+  "pack-format": 1,
+  "reskins": [
+    {
+      "type": "stick_attacker",
+      "name": "Red Team Stick",
+      "path": "textures/sticks/attacker/red-team-stick.png"
+    },
+    {
+      "type": "stick_attacker",
+      "name": "Blue Team Skin",
+      "path": "textures/sticks/attacker/blue-team-skin.png"
+    }
+  ]
+}

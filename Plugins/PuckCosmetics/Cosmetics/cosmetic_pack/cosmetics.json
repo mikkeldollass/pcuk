@@ -1,0 +1,55 @@
+{
+  "bundle": "cosmetics",
+  "cosmetics": [
+    {
+      "id": "backpack",
+      "name": "Comp Backpack",
+      "attachTo": "spine",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqudpfvDQ8efvQw9prjxdIDaEdIwWxHAvWsg&s",
+      "hat": true,
+      "glossiness": 0
+    },
+    {
+      "id": "hockeymask",
+      "name": "Hockey Mask",
+      "attachTo": "head",
+      "image": "https://partyvikings.dk/media/catalog/product/cache/93a1f39fe77514ae376c429205554830/n/i/nissehue_deluxe.jpg",
+      "hat": true
+    },
+    {
+      "id": "heads",
+      "name": "Shoulder Heads",
+      "attachTo": "spine",
+      "image": "https://partyvikings.dk/media/catalog/product/cache/93a1f39fe77514ae376c429205554830/n/i/nissehue_deluxe.jpg",
+      "hat": true
+    },
+    {
+      "id": "green_diamond",
+      "name": "Levitating Diamond",
+      "attachTo": "head",
+      "image": "https://partyvikings.dk/media/catalog/product/cache/93a1f39fe77514ae376c429205554830/n/i/nissehue_deluxe.jpg",
+      "hat": true
+    },
+    {
+      "id": "cap",
+      "name": "Backwards Cap",
+      "attachTo": "head",
+      "image": "https://partyvikings.dk/media/catalog/product/cache/93a1f39fe77514ae376c429205554830/n/i/nissehue_deluxe.jpg",
+      "hat": false
+    },
+    {
+      "id": "balaclava",
+      "name": "Balaclava",
+      "attachTo": "head",
+      "image": "https://partyvikings.dk/media/catalog/product/cache/93a1f39fe77514ae376c429205554830/n/i/nissehue_deluxe.jpg",
+      "hat": false
+    },
+    {
+      "id": "goggles",
+      "name": "Snow Goggles",
+      "attachTo": "head",
+      "image": "https://partyvikings.dk/media/catalog/product/cache/93a1f39fe77514ae376c429205554830/n/i/nissehue_deluxe.jpg",
+      "hat": true
+    }
+  ]
+}

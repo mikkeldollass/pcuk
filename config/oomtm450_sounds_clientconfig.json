@@ -1,0 +1,15 @@
+{
+  "LogInfo": true,
+  "DisableMod": false,
+  "Music": true,
+  "MusicVolume": 0.8,
+  "HornVolume": 1.0,
+  "FaceoffMusicVolume": 1.0,
+  "WarmupMusicVolume": 1.0,
+  "GoalMusicVolume": 1.0,
+  "BetweenPeriodsMusicVolume": 1.0,
+  "GameOverMusicVolume": 1.0,
+  "CustomGoalHorns": true,
+  "WarmupMusic": true,
+  "LazyLoading": true
+}

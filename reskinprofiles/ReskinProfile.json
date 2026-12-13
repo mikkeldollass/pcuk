@@ -1,0 +1,316 @@
+{
+  "stickAttackerBlueRef": null,
+  "stickAttackerBluePersonalRef": null,
+  "stickAttackerRedRef": null,
+  "stickAttackerRedPersonalRef": null,
+  "stickGoalieBlueRef": null,
+  "stickGoalieBluePersonalRef": null,
+  "stickGoalieRedRef": null,
+  "stickGoalieRedPersonalRef": null,
+  "blueSkaterTorsoRef": null,
+  "blueSkaterGroinRef": null,
+  "blueGoalieTorsoRef": null,
+  "blueGoalieGroinRef": null,
+  "redSkaterTorsoRef": null,
+  "redSkaterGroinRef": null,
+  "redGoalieTorsoRef": null,
+  "redGoalieGroinRef": null,
+  "blueLegPadLeftRef": null,
+  "blueLegPadRightRef": null,
+  "redLegPadLeftRef": null,
+  "redLegPadRightRef": null,
+  "blueLegPadDefaultColor": {
+    "r": 0.151,
+    "g": 0.151,
+    "b": 0.151,
+    "a": 1.0
+  },
+  "redLegPadDefaultColor": {
+    "r": 0.151,
+    "g": 0.151,
+    "b": 0.151,
+    "a": 1.0
+  },
+  "blueGoalieHelmetRef": null,
+  "redGoalieHelmetRef": null,
+  "blueGoalieHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieMaskRef": null,
+  "redGoalieMaskRef": null,
+  "blueGoalieMaskColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieMaskColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieCageColor": {
+    "r": 0.708,
+    "g": 0.708,
+    "b": 0.708,
+    "a": 1.0
+  },
+  "redGoalieCageColor": {
+    "r": 0.708,
+    "g": 0.708,
+    "b": 0.708,
+    "a": 1.0
+  },
+  "blueSkaterHelmetRef": null,
+  "redSkaterHelmetRef": null,
+  "blueSkaterHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redSkaterHelmetColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueSkaterLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redSkaterLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueGoalieLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redGoalieLetteringColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueSkaterNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redSkaterNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueGoalieNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "redGoalieNumberOutlineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "blueSkaterNumberOutlineWidth": 0.0,
+  "redSkaterNumberOutlineWidth": 0.0,
+  "blueGoalieNumberOutlineWidth": 0.0,
+  "redGoalieNumberOutlineWidth": 0.0,
+  "puckRef": null,
+  "puckListRef": [],
+  "fullArenaEnabled": false,
+  "fullArenaBundle": "",
+  "fullArenaPrefab": "Arena",
+  "fullArenaWorkshopId": "",
+  "crowdEnabled": false,
+  "hangarEnabled": true,
+  "glassEnabled": true,
+  "scoreboardEnabled": false,
+  "iceRef": null,
+  "iceSmoothness": 0.802,
+  "boardsBorderTopColor": {
+    "r": 0.0,
+    "g": 0.260123,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "boardsMiddleColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "boardsBorderBottomColor": {
+    "r": 1.0,
+    "g": 0.868332,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "pillarsColor": {
+    "r": 0.7830189,
+    "g": 0.7830189,
+    "b": 0.7830189,
+    "a": 1.0
+  },
+  "glassSmoothness": 1.0,
+  "spectatorDensity": 0.25,
+  "netRef": null,
+  "blueSkaterBladeTapeMode": "Unchanged",
+  "blueSkaterBladeTapeRef": null,
+  "blueSkaterBladeTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueSkaterShaftTapeMode": "Unchanged",
+  "blueSkaterShaftTapeRef": null,
+  "blueSkaterShaftTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueGoalieBladeTapeMode": "Unchanged",
+  "blueGoalieBladeTapeRef": null,
+  "blueGoalieBladeTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueGoalieShaftTapeMode": "Unchanged",
+  "blueGoalieShaftTapeRef": null,
+  "blueGoalieShaftTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redSkaterBladeTapeMode": "Unchanged",
+  "redSkaterBladeTapeRef": null,
+  "redSkaterBladeTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redSkaterShaftTapeMode": "Unchanged",
+  "redSkaterShaftTapeRef": null,
+  "redSkaterShaftTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redGoalieBladeTapeMode": "Unchanged",
+  "redGoalieBladeTapeRef": null,
+  "redGoalieBladeTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "redGoalieShaftTapeMode": "Unchanged",
+  "redGoalieShaftTapeRef": null,
+  "redGoalieShaftTapeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "blueTeamColorEnabled": false,
+  "redTeamColorEnabled": false,
+  "blueTeamColor": {
+    "r": 0.231,
+    "g": 0.51,
+    "b": 0.965,
+    "a": 1.0
+  },
+  "redTeamColor": {
+    "r": 0.82,
+    "g": 0.2,
+    "b": 0.2,
+    "a": 1.0
+  },
+  "blueTeamName": "",
+  "redTeamName": "",
+  "skyboxAtmosphereThickness": 1.0,
+  "skyboxExposure": 1.3,
+  "skyboxSunDisk": 1.0,
+  "skyboxSunSize": 0.04,
+  "skyboxSunSizeConvergence": 5.0,
+  "skyboxGroundColor": {
+    "r": 0.369,
+    "g": 0.349,
+    "b": 0.341,
+    "a": 1.0
+  },
+  "skyboxSkyTint": {
+    "r": 0.5,
+    "g": 0.5,
+    "b": 0.5,
+    "a": 1.0
+  },
+  "puckFXOutlineColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "puckFXOutlineKernelSize": 1,
+  "puckFXElevationIndicatorColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "puckFXVerticalityLineColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.8
+  },
+  "puckFXVerticalityLineStartAlpha": 0.5,
+  "puckFXVerticalityLineEndAlpha": 1.0,
+  "puckFXTrailEnabled": false,
+  "puckFXTrailColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "puckFXTrailStartWidth": 0.1,
+  "puckFXTrailEndWidth": 0.0,
+  "puckFXTrailLifetime": 0.6,
+  "puckFXTrailStartAlpha": 1.0,
+  "puckFXTrailEndAlpha": 0.0,
+  "puckFXSilhouetteColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.502
+  },
+  "puckShrinkViewmodel": true
+}

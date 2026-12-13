@@ -1,0 +1,42 @@
+{
+    "extraCommands": [
+        "/vs:J",
+        "/vw:K",
+        "/s:G"
+    ],
+    "prefills": [
+        "/w |U",
+        "/r |R"
+    ],
+    "positionSettingsRaw": [],
+    "trustedServerModsRaw": [],
+    "enableTagCustomization": false,
+    "autoApplyTagOnJoin": true,
+    "customTag": "",
+    "enablePanelCustomization": true,
+    "enableSounds": false,
+    "enableAdminSettings": false,
+    "musicvol": 0.5,
+    "warmupmusic": true,
+    "enableColor": true,
+    "enableRichText": true,
+    "colorHex": "#a861ff",
+    "panelAlpha": 1.0,
+    "_panelHueSlider": 0.0,
+    "_panelSaturationSlider": 0.0,
+    "_panelBrightnessSlider": 0.20000000298023225,
+    "enableChatRichText": true,
+    "enableEmojiPicker": true,
+    "disableArenaVisuals": false,
+    "disableArenaProps": false,
+    "disableArenaLights": false,
+    "disableArenaSkybox": false,
+    "disableArenaParticles": false,
+    "arenaAudioVolume": 0.8999999761581421,
+    "enableRecentPlayers": true,
+    "enableLiveLogging": true,
+    "mentionSoundEnabled": true,
+    "mentionSoundVolume": 0.5,
+    "selectedMentionSound": "MentionPingDefault.mp3",
+    "enableDebugLogging": false
+}

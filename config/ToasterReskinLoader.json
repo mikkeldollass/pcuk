@@ -1,0 +1,10 @@
+{
+  "DebugLoggingModeEnabled": false,
+  "BigHeadsEnabled": false,
+  "ShowPersonalization": true,
+  "ShowOtherPlayersHats": true,
+  "ShowNonNaturalSkinTones": true,
+  "ShowLevelUpNotifications": true,
+  "ShareReskinAnalytics": true,
+  "ShareSettingsAnalytics": true
+}

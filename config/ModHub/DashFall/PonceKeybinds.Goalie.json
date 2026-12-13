@@ -1,0 +1,38 @@
+{
+    "divekey": [
+        "F"
+    ],
+    "standingdashleftkey": [
+        "Q"
+    ],
+    "standingdashrightkey": [
+        "E"
+    ],
+    "twistleftkey": [
+        "Z"
+    ],
+    "twistrightkey": [
+        "C"
+    ],
+    "slideinfluenceleftkey": [
+        "Z"
+    ],
+    "slideinfluencerightkey": [
+        "C"
+    ],
+    "slideinfluenceforwardkey": [
+        "W"
+    ],
+    "slideinfluencebackwardkey": [
+        "S"
+    ],
+    "divekeytype": "PRESS",
+    "standingdashleftkeytype": "PRESS",
+    "standingdashrightkeytype": "PRESS",
+    "twistleftkeytype": "DOUBLE PRESS",
+    "twistrightkeytype": "DOUBLE PRESS",
+    "slideinfluenceleftkeytype": "CONTINUOUS",
+    "slideinfluencerightkeytype": "CONTINUOUS",
+    "slideinfluenceforwardkeytype": "CONTINUOUS",
+    "slideinfluencebackwardkeytype": "CONTINUOUS"
+}

@@ -1,0 +1,8 @@
+{
+  "EnableCustomMeshes": false,
+  "PuckScale": 1,
+  "ExtraLegPadTweening": false,
+  "LegPadReturnTime": 1.75,
+  "LegPadSpreadVelocityFactor": 0.649999976,
+  "LegPadExtensionLimit": 1.35000002
+}

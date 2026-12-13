@@ -1,0 +1,17 @@
+# Custom emoji links - one per line, same style as SprayMod:
+#   name = https://example.com/image.png
+#   https://example.com/other.gif   (name taken from the file name)
+# Supported: png, jpg, gif (animated gifs work). Downloads are cached.
+# Delete lines you don't want - this file is only created once.
+
+cronchycat = https://files.catbox.moe/55gz6v.gif
+cat-yipee = https://files.catbox.moe/a194zv.gif
+thevoices = https://files.catbox.moe/jzaaeh.gif
+bocchioverload = https://files.catbox.moe/wdzwr7.gif
+catJAM = https://files.catbox.moe/6xy3ks.gif
+anyayay = https://files.catbox.moe/xksm7t.gif
+dead = https://files.catbox.moe/n2yn0e.gif
+huh = https://files.catbox.moe/4d0k8y.gif
+plink = https://files.catbox.moe/gr6t6v.gif
+verycat = https://files.catbox.moe/qtr3dp.gif
+catkiss = https://files.catbox.moe/g5pw76.gif

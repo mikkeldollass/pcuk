@@ -1,0 +1,116 @@
+{
+    "version": 11,
+    "intervalSeconds": 240,
+    "prefix": "Ponce Arena",
+    "messages": [
+        {
+            "category": "tips",
+            "text": "Press <color=#8ec5ff>F1</color> for arena settings. Crowd, board ads, screens, lighting and the rink all live in there.",
+            "panel": "General"
+        },
+        {
+            "category": "website",
+            "text": "Every game played in these servers ends up on poncepuck.net. Check your match history and replays there.",
+            "link": "https://poncepuck.net/matches/"
+        },
+        {
+            "category": "discord",
+            "text": "Scrims get sorted in Discord hours before anyone turns up here. discord.gg/poncepuck"
+        },
+        {
+            "category": "tips",
+            "text": "The arena's <color=#8ec5ff>F1</color> menu has a search box at the top. Type what you are after instead of hunting through the tabs."
+        },
+        {
+            "category": "league",
+            "text": "League games are refereed and recorded. Consider watching some matches.",
+            "link": "https://poncepuck.net/pphl/schedule/"
+        },
+        {
+            "category": "website",
+            "text": "poncepuck.net has leaderboards if you want to know where you match up against others.",
+            "link": "https://poncepuck.net/stats/"
+        },
+        {
+            "category": "tips",
+            "text": "The board ads have a switch of their own.",
+            "panel": "Boards"
+        },
+        {
+            "category": "discord",
+            "text": "Arena bug reports go to discord.gg/poncepuck. They actually get read."
+        },
+        {
+            "category": "league",
+            "text": "The Ponce Puck Hockey League drafts a new season a few times a year. Signups go up in Discord first.",
+            "link": "https://poncepuck.net/pphl/signup/"
+        },
+        {
+            "category": "tips",
+            "text": "Running low on frames? Turn the crowd off. It can be the heaviest thing the pack draws.",
+            "panel": "Crowd"
+        },
+        {
+            "category": "website",
+            "text": "Your stats from tonight will be on poncepuck.net before you finish your next game.",
+            "link": "https://poncepuck.net/stats/"
+        },
+        {
+            "category": "discord",
+            "text": "Looking for players? Check our discord server at discord.gg/poncepuck"
+        },
+        {
+            "category": "tips",
+            "text": "Five skyboxes are available, and the ice and boards recolor too.",
+            "panel": "Look"
+        },
+        {
+            "category": "league",
+            "text": "PoncePuckHockeyLeague (PPHL) plays in this arena. Watch a game and consider signing up.",
+            "link": "https://poncepuck.net/pphl/signup/"
+        },
+        {
+            "category": "website",
+            "text": "The schedule lives at poncepuck.net.",
+            "link": "https://poncepuck.net/pphl/schedule/"
+        },
+        {
+            "category": "tips",
+            "text": "Tired of something in the arena? Everything can be switched off, or silenced one group at a time.",
+            "panel": "General"
+        },
+        {
+            "category": "ranked",
+            "text": "Pickups run through the ranked queue at poncepuck.net/ranked. NA and EU have separate queues.",
+            "link": "https://poncepuck.net/ranked/"
+        },
+        {
+            "category": "tips",
+            "text": "<color=#8ec5ff>F2</color> opens the web overlay. View our motd or quickly check out our website from in game.",
+            "link": "https://poncepuck.net/motd/"
+        },
+        {
+            "category": "discord",
+            "text": "Reports go through a ticket in the Discord rather than chat. discord.gg/poncepuck"
+        },
+        {
+            "category": "tips",
+            "text": "<color=#8ec5ff>F3</color> is the practice menu. Cones, mini nets, a passer and an AI goalie, all warmup only.",
+            "link": "https://poncepuck.net/commands/"
+        },
+        {
+            "category": "ranked",
+            "text": "The ranked page picks the teams for you. Queue up at poncepuck.net/ranked.",
+            "link": "https://poncepuck.net/ranked/"
+        },
+        {
+            "category": "tips",
+            "text": "<color=#8ec5ff>F4</color> opens Comp Adjust. Adjust your bindings, opt in's and settings there.",
+            "link": "https://poncepuck.net/commands/"
+        },
+        {
+            "category": "discord",
+            "text": "A report needs proof and the player's Steam ID, plus roughly when it happened and which server. Their SteamID64 sits on their profile page on the site."
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "phaseDurationMap": {
+    "None": 0,
+    "Warmup": 60,
+    "PreGame": 10,
+    "FaceOff": 5,
+    "Play": 300,
+    "BlueScore": 5,
+    "RedScore": 5,
+    "Replay": 10,
+    "Intermission": 10,
+    "GameOver": 30,
+    "PostGame": 10
+  },
+  "spawnDelay": 5,
+  "maxPeriods": 3
+}

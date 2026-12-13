@@ -1,0 +1,891 @@
+﻿[2026-12-13 15:21:44.058] [INFO] [VisualElementHarmonyPatch] Applying patches
+[2026-12-13 15:21:44.157] [INFO] [PatchManager] Patching took 289 ms
+[2026-12-13 15:21:44.283] [INFO] [InputManager] Loaded 30 key binds: {
+  "Move Forward": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/w",
+    "Interactions": ""
+  },
+  "Move Backward": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/s",
+    "Interactions": ""
+  },
+  "Turn Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/a",
+    "Interactions": ""
+  },
+  "Turn Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/d",
+    "Interactions": ""
+  },
+  "Blade Angle Up": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/scroll/up",
+    "Interactions": ""
+  },
+  "Blade Angle Down": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/scroll/down",
+    "Interactions": ""
+  },
+  "Slide": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/leftCtrl",
+    "Interactions": ""
+  },
+  "Sprint": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/leftShift",
+    "Interactions": ""
+  },
+  "Track": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/leftButton",
+    "Interactions": ""
+  },
+  "Look": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/rightButton",
+    "Interactions": ""
+  },
+  "Jump": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/space",
+    "Interactions": ""
+  },
+  "Stop": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f",
+    "Interactions": ""
+  },
+  "Twist Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/a",
+    "Interactions": "DoublePress"
+  },
+  "Twist Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/d",
+    "Interactions": "DoublePress"
+  },
+  "Dash Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/a",
+    "Interactions": "DoublePress"
+  },
+  "Dash Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/d",
+    "Interactions": "DoublePress"
+  },
+  "Extend Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/q",
+    "Interactions": ""
+  },
+  "Extend Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/e",
+    "Interactions": ""
+  },
+  "Lateral Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/q",
+    "Interactions": ""
+  },
+  "Lateral Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/e",
+    "Interactions": ""
+  },
+  "Talk": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/v",
+    "Interactions": ""
+  },
+  "All Chat": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/y",
+    "Interactions": ""
+  },
+  "Team Chat": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/u",
+    "Interactions": ""
+  },
+  "Position Select": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/p",
+    "Interactions": ""
+  },
+  "Scoreboard": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/tab",
+    "Interactions": ""
+  },
+  "Debug 1": {
+    "ModifierPath": null,
+    "Path": "\u003CKeyboard\u003E/f5",
+    "Interactions": ""
+  },
+  "Respawn Puck": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/r",
+    "Interactions": ""
+  },
+  "Use": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f",
+    "Interactions": ""
+  },
+  "Vote Yes": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f1",
+    "Interactions": ""
+  },
+  "Vote No": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f2",
+    "Interactions": ""
+  }
+}
+[2026-12-13 15:21:44.343] [INFO] [MousePollingRateHarmonyPatch] Applying patches
+[2026-12-13 15:21:44.352] [INFO] [MousePollingRateMonitor] Measuring the mouse polling rate
+[2026-12-13 15:21:44.391] [INFO] [ApplicationManager] Setting display to 0
+[2026-12-13 15:21:44.393] [INFO] [ApplicationManager] Display change in progress: True
+[2026-12-13 15:21:44.439] [INFO] [ItemManager] Loaded 333 items
+[2026-12-13 15:21:44.453] [INFO] Odin Serializer ArchitectureInfo initialization with defaults (all unaligned read/writes disabled).
+[2026-12-13 15:21:44.454] [INFO] Odin Serializer detected whitelisted runtime platform WindowsPlayer and memory read test succeeded; enabling all unaligned memory read/writes.
+[2026-12-13 15:21:44.750] [INFO] [SongLibrary] Loading songs from C:\Program Files (x86)\Steam\steamapps\common\Puck\Music
+[2026-12-13 15:21:44.762] [INFO] [SongLibrary] Watching songs in C:\Program Files (x86)\Steam\steamapps\common\Puck\Music
+[2026-12-13 15:21:44.782] [INFO] [GameSceneManager] Loading scene locker_room
+[2026-12-13 15:21:44.810] [INFO] [SteamManager] Initializing Steam
+[2026-12-13 15:21:44.884] [INFO] [SteamManager] Initialized as client
+[2026-12-13 15:21:44.884] [INFO] [SteamManager] Connected to Steam
+[2026-12-13 15:21:44.899] [INFO] [SocketIOBackendTransport] WebSocket connection started
+[2026-12-13 15:21:44.904] [INFO] [SocketIOBackendTransport] Creating WebSocket (url: wss://puck.nasejevs.com, transport: WebSocket)
+[2026-12-13 15:21:44.957] [INFO] [ModManager] Loading plugins from C:\Program Files (x86)\Steam\steamapps\common\Puck\Plugins
+[2026-12-13 15:21:44.960] [INFO] [ModManager] Adding plugin Prefix
+[2026-12-13 15:21:44.967] [INFO] [ModManager] Adding plugin PuckCosmetics
+[2026-12-13 15:21:44.967] [INFO] [ModManager] Adding mod 3798772890
+[2026-12-13 15:21:44.969] [INFO] [ModManager] Adding mod 3764816187
+[2026-12-13 15:21:44.969] [INFO] [ModManager] Adding mod 3501446576
+[2026-12-13 15:21:44.969] [INFO] [ModManager] Adding mod 3669628907
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3709814576
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3765045334
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3574183948
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3578502215
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3800009738
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3566470321
+[2026-12-13 15:21:44.970] [INFO] [ModManager] Adding mod 3791164153
+[2026-12-13 15:21:44.972] [INFO] [ModManager] Adding mod 3785546857
+[2026-12-13 15:21:44.972] [INFO] [ModManager] Adding mod 3791535046
+[2026-12-13 15:21:44.972] [INFO] [ModManager] Adding mod 3508833226
+[2026-12-13 15:21:44.972] [INFO] [ModManager] Adding mod 3557657415
+[2026-12-13 15:21:44.972] [INFO] [ModManager] Adding mod 3561076649
+[2026-12-13 15:21:44.973] [INFO] [ModManager] Adding mod 3498476517
+[2026-12-13 15:21:44.973] [INFO] [ModManager] Adding mod 3745510574
+[2026-12-13 15:21:44.973] [INFO] [ModManager] Adding mod 3517750838
+[2026-12-13 15:21:44.973] [INFO] [ModManager] Adding mod 3498643565
+[2026-12-13 15:21:44.974] [INFO] [ModManager] Adding mod 3637659068
+[2026-12-13 15:21:44.974] [INFO] [ModManager] Adding mod 3650944968
+[2026-12-13 15:21:44.976] [INFO] [DownedIndicator] Enabling...
+[2026-12-13 15:21:44.976] [INFO] [DownedIndicator] Environment: client.
+[2026-12-13 15:21:44.990] [INFO] [DownedIndicator] Patching methods...
+[2026-12-13 15:21:45.013] [INFO] [DownedIndicator] All patched! Patched methods:
+[2026-12-13 15:21:45.015] [INFO] [DownedIndicator]  - UIMinimap.CreatePlayer
+[2026-12-13 15:21:45.015] [INFO] [DownedIndicator]  - UIMinimap.Update
+[2026-12-13 15:21:45.015] [INFO] [DownedIndicator] Enabled!
+[2026-12-13 15:21:45.015] [INFO] [ModManager] Adding mod 3630067097
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3731590319
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3515055873
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3617558408
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3735665174
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3748518702
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3742515918
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3638120869
+[2026-12-13 15:21:45.016] [INFO] [ModManager] Adding mod 3647798751
+[2026-12-13 15:21:45.017] [INFO] [ModManager] Adding mod 3701929577
+[2026-12-13 15:21:45.017] [INFO] [ModManager] Adding mod 3689734278
+[2026-12-13 15:21:45.018] [INFO] [ModManager] Adding mod 3724502426
+[2026-12-13 15:21:45.018] [INFO] [ModManager] Adding mod 3574337071
+[2026-12-13 15:21:45.018] [INFO] [ModManager] Adding mod 3713013621
+[2026-12-13 15:21:45.018] [INFO] [ModManager] Adding mod 3675882707
+[2026-12-13 15:21:45.018] [INFO] [ModManager] Adding mod 3544923970
+[2026-12-13 15:21:45.027] [INFO] [SoundFX] Pack scan: 1 pack(s) - Ponce (built-in)
+[2026-12-13 15:21:45.029] [INFO] [SoundModWorkshop] Sounds dir choice: plugin='C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3544923970\B1572\StreamingAssets\sounds' hasFiles=False, root='C:\Program Files (x86)\Steam\steamapps\common\Puck\StreamingAssets\sounds' hasFiles=False. Using primary: C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3544923970\B1572\StreamingAssets\sounds. Pack: Ponce
+[2026-12-13 15:21:45.038] [INFO] [SoundModWorkshop] Library built. Counts: PuckHitBoards:1, PuckHitBoardsSlow:1, PuckHitGlass:5, PuckHitGlassSlow:3, PuckHitIce:4, PuckShot:2, PuckShotSlow:5, PuckStickHandling:5, PuckHitPost:0, PuckHitBody:0, StickDragIce:0, BodyGrunt:0, StickTap:0, SkatingLoop:0, SkateStop:0, PuckHitNet:0, PuckHitPuck:0
+[2026-12-13 15:21:45.066] [INFO] [SoundFX] Client one-shot interception active.
+[2026-12-13 15:21:45.069] [INFO] [SoundModWorkshop] Enabled. Library: PuckHitBoards:1, PuckHitBoardsSlow:1, PuckHitGlass:5, PuckHitGlassSlow:3, PuckHitIce:4, PuckShot:2, PuckShotSlow:5, PuckStickHandling:5, PuckHitPost:0, PuckHitBody:0, StickDragIce:0, BodyGrunt:0, StickTap:0, SkatingLoop:0, SkateStop:0, PuckHitNet:0, PuckHitPuck:0
+[2026-12-13 15:21:45.069] [INFO] [ModManager] Adding mod 3531395717
+[2026-12-13 15:21:45.069] [INFO] [ModManager] Adding mod 3670938826
+[2026-12-13 15:21:45.069] [INFO] [ModManager] Adding mod 3693646900
+[2026-12-13 15:21:45.069] [INFO] [ModManager] Adding mod 3640385776
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3646785422
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3510279949
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3495059812
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3739777757
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3543744568
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3738694852
+[2026-12-13 15:21:45.071] [INFO] [ModManager] Adding mod 3497550964
+[2026-12-13 15:21:45.075] [INFO] [ToasterReskinLoader] Enabling 2.6.3...
+[2026-12-13 15:21:45.075] [INFO] [ToasterReskinLoader] Environment: client.
+[2026-12-13 15:21:45.075] [INFO] [ToasterReskinLoader] Patching methods...
+[2026-12-13 15:21:45.312] [INFO] [ToasterReskinLoader] [Timing] harmony.PatchAll: 236 ms (cumulative 236 ms)
+[2026-12-13 15:21:45.312] [INFO] [ToasterReskinLoader] All patched! Patched methods:
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMinimap.Update
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIOverlays.OnGoalScored
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMinimap.get_ShouldBeVisible
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.CreateChatMessageRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.ParseChatContent
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UnityEngine.TextSelectingUtilities.Copy
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.Initialize
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.StopInput
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UINavigator.OnPauseActionPerformed
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.UpdateQuickChatRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIDebug.SetBuild
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - BasePlugin`1[[BasePluginState, Puck, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]].Enable
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - LockerRoomStick.SetSkinID
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - LockerRoomPlayer.ApplySettings
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - ChatManager.OnChatMessageSendRequested
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIPopups.OnReconnectionModsRequired
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - PopupMissingModsPopupContent.Initialize
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMainMenu.get_ShouldBeVisible
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIFooter.get_ShouldBeVisible
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIPauseMenu.get_ShouldBeVisible
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIGameState.get_ShouldBeVisible
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UnityEngine.UIElements.UIDocument.OnEnable
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - CrowdManager.RegisterCrowdPosition
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - Scoreboard.TurnOn
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - Scoreboard.TurnOff
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMods.Render
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMods.UpdateModRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMods.UpdatePluginRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - PuckElevationIndicator.Start
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - Puck.OnNetworkPostSpawn
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - PlayerBody.ApplyCustomizations
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - PlayerInput.Update
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - Stick.ApplyCustomizations
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMatchmaking.Render
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMinimap.UpdatePlayer
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMinimap.UpdateStick
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - ScoreboardRows.UpdateRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIContextMenu.Open
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIContextMenu.Close
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIPositionSelect.UpdatePosition
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UITeamSelect.Render
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIAnnouncements.ShowScore
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIGameState.SetScore
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - PlayerUtils.WrapInTeamColor
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - ChatManager.AddChatMessage
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.HandleShown
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMainMenu.Initialize
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - MatchmakingStatus.GetCurrent
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - MatchmakingStatus.RequestAction
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.UpdateServerRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.Initialize
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.OnServerBrowserEndPointsReceived
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - PopupMissingPasswordContent.Initialize
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.SetServerPreviewData
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.ComparePlayers
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.ComparePing
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.CompareServerNames
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.IsServerShown
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.OnServerPreviewReceived
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.OnServerBrowserPingsCompleted
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.GetPlayersText
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.GetPingText
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIServerBrowser.UpdateResultCount
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChatMessage.Blur
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChatMessage.Focus
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.HandleShown
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.StartInput
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.RefreshContentAndScroll
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIChat.UpdateChatMessageRow
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIUsernames.UpdateUsername
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIUsernames.Update
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIPauseMenu.SetTickRate
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIScoreboard.Render
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIGameState.SetTick
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIScoreboard.StyleServer
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIView.ApplyVisibility
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIVotes.Initialize
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIMinimap.CreatePuck
+[2026-12-13 15:21:45.313] [INFO] [ToasterReskinLoader]  - UIHUD.SetTeam
+[2026-12-13 15:21:45.314] [INFO] [ToasterReskinLoader] [Timing] LogAllPatchedMethods: 2 ms (cumulative 238 ms)
+[2026-12-13 15:21:45.315] [INFO] [ToasterReskinLoader] [PathManager] Resolved game root: C:\Program Files (x86)\Steam\steamapps\common\Puck
+[2026-12-13 15:21:45.318] [INFO] [ToasterReskinLoader] [Timing] ModSettings.Load+Save: 4 ms (cumulative 242 ms)
+[2026-12-13 15:21:45.385] [INFO] [ToasterReskinLoader] Loading reskin packs...
+[2026-12-13 15:21:45.385] [INFO] [ToasterReskinLoader] [PathManager] Resolved workshop root: C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020
+[2026-12-13 15:21:45.385] [INFO] [ToasterReskinLoader] Looking for packs in workshop: C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020 (plus Steam-reported item folders)
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader] [PathManager] Workshop item folders: 51 (51 from Steam, 0 outside C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020)
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3798772890
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3764816187
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3501446576
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3669628907
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3709814576
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3765045334
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3574183948
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3578502215
+[2026-12-13 15:21:45.391] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3800009738
+[2026-12-13 15:21:45.392] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3566470321
+[2026-12-13 15:21:45.395] [INFO] [ToasterReskinLoader]  - Loaded pack: beta_reskin v1.0.0 with 12 reskins.
+[2026-12-13 15:21:45.395] [INFO] [ToasterReskinLoader]  - Loaded pack: U4IA's Vibrant Pucks Pack v1.3.0 with 15 reskins.
+[2026-12-13 15:21:45.396] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3791535046
+[2026-12-13 15:21:45.396] [INFO] [ToasterReskinLoader]  - Loaded pack: Roller Pucks v1.0.0 with 8 reskins.
+[2026-12-13 15:21:45.396] [INFO] [ToasterReskinLoader]  - Loaded pack: Stellaric's Reskins v1.0.0 with 11 reskins.
+[2026-12-13 15:21:45.396] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3561076649
+[2026-12-13 15:21:45.399] [INFO] [ToasterReskinLoader]  - Loaded pack: Toaster's Reskins v1.1.0 with 55 reskins.
+[2026-12-13 15:21:45.399] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3745510574
+[2026-12-13 15:21:45.401] [INFO] [ToasterReskinLoader]  - Loaded pack: PotHat's Dark Goose Skins v1.0.0 with 54 reskins.
+[2026-12-13 15:21:45.401] [INFO] [ToasterReskinLoader]  - Loaded pack: Gockey's Reskins v2.0.0 with 8 reskins.
+[2026-12-13 15:21:45.401] [INFO] [ToasterReskinLoader]  - Loaded pack: Goalie's Dark Rink v1.0.0 with 3 reskins.
+[2026-12-13 15:21:45.401] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3650944968
+[2026-12-13 15:21:45.401] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3630067097
+[2026-12-13 15:21:45.401] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3731590319
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3515055873
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3617558408
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3735665174
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3748518702
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3742515918
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Loaded pack: Sky's Reskins v1.0.0 with 5 reskins.
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Loaded pack: WackY's Weird Pucks v1.0.0 with 11 reskins.
+[2026-12-13 15:21:45.402] [INFO] [ToasterReskinLoader]  - Loaded pack: BLAX Reskin v2.0.0 with 11 reskins.
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3689734278
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3724502426
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3574337071
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3713013621
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3675882707
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3544923970
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3531395717
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3670938826
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Loaded pack: GameShoot's Reskins v2.0.0 with 11 reskins.
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3640385776
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3646785422
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3510279949
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3495059812
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Loaded pack: Denmark Jerseys v1.0.0 with 6 reskins.
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3543744568
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Loaded pack: Lucky pack v1.0.0 with 5 reskins.
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3497550964
+[2026-12-13 15:21:45.403] [INFO] [ToasterReskinLoader]  - Missing reskinpack.json in C:\Program Files (x86)\Steam\steamapps\workshop\content\2994020\3673692112
+[2026-12-13 15:21:45.404] [INFO] [ToasterReskinLoader]  - Loaded pack: Denmark Team Jerseys v1.0.0 with 2 reskins.
+[2026-12-13 15:21:45.404] [INFO] [ToasterReskinLoader] Looking for packs in: C:\Program Files (x86)\Steam\steamapps\common\Puck\reskinpacks
+[2026-12-13 15:21:45.405] [INFO] [ToasterReskinLoader]  - Loaded pack: Colored Team Sticks v1.0.0 with 2 reskins.
+[2026-12-13 15:21:45.405] [INFO] [ToasterReskinLoader] Loaded 16 packs
+[2026-12-13 15:21:45.406] [INFO] [ToasterReskinLoader] Packs are loaded!
+[2026-12-13 15:21:45.407] [INFO] [ToasterReskinLoader] Loading reskin profile from: C:\Program Files (x86)\Steam\steamapps\common\Puck\reskinprofiles\ReskinProfile.json
+[2026-12-13 15:21:45.415] [INFO] [ToasterReskinLoader] Reskin profile loaded successfully.
+[2026-12-13 15:21:45.415] [INFO] [ToasterReskinLoader] Profile is loaded!
+[2026-12-13 15:21:45.416] [INFO] [ToasterReskinLoader] [FullArena] Initializing arena swapping system...
+[2026-12-13 15:21:45.417] [ERROR] [ToasterReskinLoader] [FullArena] SceneryChanger.dll not found! This feature requires the SceneryChanger mod.
+[2026-12-13 15:21:45.477] [INFO] [ToasterReskinLoader] [Hats] Loaded 18/18 hat prefabs.
+[2026-12-13 15:21:45.483] [INFO] [ToasterReskinLoader] [Gender] Loaded prefabs - femaleTorso: torsoFemale, maleTorso: torsoMale, femaleGroin: groinFemale
+[2026-12-13 15:21:45.484] [WARNING] [ToasterReskinLoader] PostProcessing not found, cannot set puck outline.
+[2026-12-13 15:21:45.485] [WARNING] [ToasterReskinLoader] PostProcessing not found, cannot set puck silhouette color.
+[2026-12-13 15:21:45.486] [INFO] [ToasterReskinLoader] ReskinManagerMenuAccessButtons::Setup()
+[2026-12-13 15:21:45.488] [INFO] [ToasterReskinLoader] [AppearanceAPI] Fetching local player appearance (76561199030061296)...
+[2026-12-13 15:21:45.494] [INFO] [ToasterReskinLoader] [QoL] slot-queue: initialized + listeners attached
+[2026-12-13 15:21:45.495] [INFO] [ToasterReskinLoader] [QoL] MainMenuButtons: initialized
+[2026-12-13 15:21:45.537] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Building Unicode fallback chain...
+[2026-12-13 15:21:45.579] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Created fallback: Segoe UI Symbol (tmp=True, uitk=True)
+[2026-12-13 15:21:45.580] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Created fallback: Segoe UI (tmp=True, uitk=True)
+[2026-12-13 15:21:45.581] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Created fallback: Segoe UI Emoji (tmp=True, uitk=True)
+[2026-12-13 15:21:45.581] [INFO] Unable to find a font file with the specified Family Name [Arial Unicode MS] and Style [Regular].
+[2026-12-13 15:21:45.581] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Skipped (not installed?): Arial Unicode MS
+[2026-12-13 15:21:45.583] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Created fallback: Arial (tmp=True, uitk=True)
+[2026-12-13 15:21:45.583] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Created fallback: Tahoma (tmp=True, uitk=True)
+[2026-12-13 15:21:45.583] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] TMP_Settings.fallbackFontAssets: 5 entries.
+[2026-12-13 15:21:45.583] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Added fallbacks to 4 TMP_FontAsset(s).
+[2026-12-13 15:21:45.585] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Patched TextSettings 'UITK Text Settings' (PanelTextSettings): now 5 fallbacks.
+[2026-12-13 15:21:45.585] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Total TextSettings patched: 1.
+[2026-12-13 15:21:45.585] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Added fallbacks to 3 UITK FontAsset(s).
+[2026-12-13 15:21:45.585] [INFO] [ToasterReskinLoader] [UnicodeFontFallback] Re-meshed 6 TMP_Text component(s).
+[2026-12-13 15:21:45.589] [INFO] [ToasterReskinLoader] BetterFriendsList enabled.
+[2026-12-13 15:21:45.590] [INFO] [ToasterReskinLoader] FriendsBoard enabled.
+[2026-12-13 15:21:45.595] [INFO] [ToasterReskinLoader] ProbeCache initialized (cached 23 probe(s))
+[2026-12-13 15:21:45.595] [INFO] [ToasterReskinLoader] ProbePing enabled.
+[2026-12-13 15:21:45.596] [INFO] [ToasterReskinLoader] [VanillaUIRetheme] Enabled
+[2026-12-13 15:21:45.596] [INFO] [ToasterReskinLoader] [AnnouncementHideGuard] Enabled
+[2026-12-13 15:21:45.598] [INFO] [ToasterReskinLoader] ServerPreviewCache initialized (cached 0 server(s))
+[2026-12-13 15:21:45.600] [INFO] [ToasterReskinLoader] Enabled!
+[2026-12-13 15:21:45.600] [INFO] [ModManager] Adding mod 3673692112
+[2026-12-13 15:21:45.600] [INFO] [ModManager] Adding mod 3751991600
+[2026-12-13 15:21:45.657] [INFO] [CameraManager] Setting active camera to type LockerRoom
+[2026-12-13 15:21:45.657] [INFO] [ToasterReskinLoader] OnSceneLoaded: locker_room
+[2026-12-13 15:21:45.663] [INFO] [ToasterReskinLoader] Local player caches reset from switching to locker room
+[2026-12-13 15:21:45.679] [INFO] [ModMenuHub] RegisterMod called: SoundFX
+[2026-12-13 15:21:45.680] [INFO] [ModMenuHub] Load: read 0 lines from file
+[2026-12-13 15:21:45.680] [INFO] [ModMenuHub] Load: parsed 0 entries
+[2026-12-13 15:21:45.680] [INFO] [ModMenuHub] Before add - entries count: 0
+[2026-12-13 15:21:45.680] [INFO] [ModMenuHub] Save: wrote 1 entries to file
+[2026-12-13 15:21:45.680] [INFO] [ModMenuHub] After add - entries count: 1, file: C:/Users/Mikkel/AppData/LocalLow/NS7/Puck\PonceMods\PonceMods_ModMenuHub.json
+[2026-12-13 15:21:45.682] [INFO] [ModMenuHub] Runner marked as primary: True
+[2026-12-13 15:21:45.682] [INFO] [ModMenuHub] Created shared hub GameObject (primary)
+[2026-12-13 15:21:45.682] [INFO] [ModMenuHub] Load: read 1 lines from file
+[2026-12-13 15:21:45.683] [INFO] [ModMenuHub] Load: parsed 1 entries
+[2026-12-13 15:21:45.683] [INFO] [ModMenuHub] RefreshFromSharedData: loaded 1 entries, isPrimary: True
+[2026-12-13 15:21:45.683] [INFO] [ModMenuHub] Registered mod: SoundFX (SOUND FX)
+[2026-12-13 15:21:45.683] [INFO] [ModMenuHub] Initialize called by: SoundFX
+[2026-12-13 15:21:45.683] [INFO] [SoundFX] Registered with ModMenuHub
+[2026-12-13 15:21:45.767] [WARNING] [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:21:45.837] [INFO] [CameraManager] Enabling camera of type LockerRoom
+[2026-12-13 15:21:45.913] [INFO] [ToasterReskinLoader] [QoL] MainMenuButtons: main menu not initialized, skipping inject
+[2026-12-13 15:21:45.963] [INFO] [ToasterReskinLoader] [QoL] MainMenuButtons.RebuildButtons: quickJoin=False browser=False
+[2026-12-13 15:21:45.979] [INFO] [ToasterReskinLoader] [Emotes] Chat input attached (InputCapture was WhileFocused).
+[2026-12-13 15:21:46.093] [INFO] [ToasterReskinLoader] Located main menu settings button: Button SettingsButton (x:0.00, y:0.00, width:NaN, height:NaN) world rect: (x:0.00, y:0.00, width:NaN, height:NaN)
+[2026-12-13 15:21:46.093] [INFO] [ToasterReskinLoader] Located pause menu settings button: Button SettingsButton (x:0.00, y:0.00, width:NaN, height:NaN) world rect: (x:0.00, y:0.00, width:NaN, height:NaN)
+[2026-12-13 15:21:46.690] [INFO] [ApplicationManager] Display change in progress: False
+[2026-12-13 15:21:46.690] [INFO] [ApplicationManager] Setting resolution to 117 with full screen mode FullScreenWindow
+[2026-12-13 15:21:46.693] [INFO] [ApplicationManager] Setting vSync to False
+[2026-12-13 15:21:46.693] [INFO] [ApplicationManager] Setting target frame rate to 240
+[2026-12-13 15:21:46.693] [INFO] [ApplicationManager] Setting quality to Ultra
+[2026-12-13 15:21:46.693] [INFO] [ApplicationManager] Setting shadow quality to High
+[2026-12-13 15:21:46.696] [INFO] [ToasterReskinLoader] [AppearanceAPI] Loaded saved appearance from server
+[2026-12-13 15:21:46.696] [INFO] [ToasterReskinLoader] [Appearance] Loaded from server: bodyType=0, skin=(1,00,0,87,0,75), hair=(0,00,0,00,0,00)
+[2026-12-13 15:21:46.705] [INFO] [ToasterReskinLoader] [AppearanceAPI] Unlocks loaded: level=21, xp=33098, hats=16
+[2026-12-13 15:21:46.747] [INFO] [ModMenuHub] Added MOD HUB button to main menu
+[2026-12-13 15:21:46.747] [INFO] [ModMenuHub] Added MOD HUB button to pause menu
+[2026-12-13 15:21:46.753] [INFO] Repeated 1 more times within 1 s: [ModMenuHub] Load: read 1 lines from file
+[2026-12-13 15:21:46.753] [INFO] [ModMenuHub] Load: read 1 lines from file
+[2026-12-13 15:21:46.753] [INFO] Repeated 1 more times within 1 s: [ModMenuHub] Load: parsed 1 entries
+[2026-12-13 15:21:46.753] [INFO] [ModMenuHub] Load: parsed 1 entries
+[2026-12-13 15:21:46.753] [INFO] Repeated 1 more times within 1 s: [ModMenuHub] RefreshFromSharedData: loaded 1 entries, isPrimary: True
+[2026-12-13 15:21:46.753] [INFO] [ModMenuHub] RefreshFromSharedData: loaded 1 entries, isPrimary: True
+[2026-12-13 15:21:46.753] [INFO] [ModMenuHub] Refreshed mod buttons, count: 1
+[2026-12-13 15:21:46.753] [INFO] [ModMenuHub] Built modifications panel
+[2026-12-13 15:21:46.770] [INFO] Repeated 1 more times within 1 s: Unable to find a font file with the specified Family Name [Arial Unicode MS] and Style [Regular].
+[2026-12-13 15:21:46.773] [INFO] [ApplicationManager] Setting mouse visibility to True
+[2026-12-13 15:21:46.826] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/18014443692907538798/40C0FAF58F228D66E7C5FB51370C3A3639AC39F8/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13874615010303569674/920B44FFD33CD041A205A191057EE2620196DFB8/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12191107728672950318/8DC0D42B97D49ED3FDA435B7CAE7B3B75AA34547/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/17142325746710372890/77CF3E5000EA220EA5800C161E2AAEE1B34B0C82/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13981525758816304607/88E443B543B019564DB0E53DB8E78148D0CAB428/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/9378494990747312368/FD1714B07B0A75202CDEA08A3F2D1D4CDF988471/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/11309169012700899673/4E7CC48E1A4E7BC38AC0A920DFFB114F3D83E458/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13505773388354631030/749E663F8C2BF99F0E7FA8F035CB7A1CD28BF295/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10733538077540020511/0C03713B4273CB67AE86FA0B0C8CC5D680F4B323/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10797701167720051689/365BC6707FFA7B00882CAC1AD8B08BD30BC50C31/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12349685530757363046/B6322D579A965E083C0757B2AC9ED3C4680CE2ED/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/16476108265056626869/622943158E599C27E0B09797EE7DCD27FBCE32BE/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/15474347432580049470/40C0FAF58F228D66E7C5FB51370C3A3639AC39F8/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12712528330143419435/D7F75DEFBFD5E99507D21222DD328B1637EF4DCC/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/11669359008572215178/6C8D92143117D3BD5D27BB62E3C73CD0FFD0C8FC/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10474445364522783241/6AC089B3D2AD4D0301740F95B2914B6A5738D175/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10698154540006421889/26155993894D4C1765E2D02994A638D1FCC9C65B/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13047739519755593014/749E663F8C2BF99F0E7FA8F035CB7A1CD28BF295/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/16437204402481041080/B068921770994B8BDF37E31FD0CCBD428233C464/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/15433208177604796050/D7E7AA5A3F4EFC3BCE30856DDED90DDB1B38FFDD/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/16642037577296034023/1C74694660E7216D2B0681EA98B478BC6648BF0B/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/18265743115713614560/FC567CA8C5ED263C4E2E1EAC6442BD57265A5DA8/
+[2026-12-13 15:21:46.827] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13998811006936657178/CBE11A88843D6B0D5E755DAE33357CF5EA8A4682/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/16502985701942981475/86EE885497009C8E6B16F840BA2B8DE83A24A47D/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13657534688379860707/4157782BF0F3C43D535AFDCE51809925AF5AF69C/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/11202935151047721949/8BCBF9699B34EE47EB46FF69EE0D6FD4DC4AD2AC/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/17218230061937075090/F705EA16FB0EA53E6B5FB0C45506119F64A6AB0F/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10611151785313141683/85335F723EFB04347E7F573B74C44EA52CF8BC3E/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13259479182148300572/CE5FB08B43FE4A29EAEEF4AC4066AD809DDB0C12/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12976387869145312932/6220B59D93402768B306C58D0A19DA1AD5A72770/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/9388521436589491252/ED9FCE0069D3A1C65945138910C8E39AAE730CC2/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12412117116443501630/B6F507E584969254FDE22F73954ACA65C78788AB/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/17546090578531310545/3968E9AF16B50E47BC1DEAF44E4E949B4BA36EB7/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10297336536421133376/4A73A7168D040355A40D056FB7691675775752A7/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12345305849886492236/A5501DF98605C17572B531E3A0D3A04FACB419E6/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10285766682939750707/DC93EE97F3DEDF28B51BB50864AE8C20F98EE4A0/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/14044411461236931077/5CD2A7274878906CB776265B63547598BFEA1727/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/14355757294207867182/5887AA61A6FA8D1B837E71CAD72D66A468DAE745/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13384302380526476655/7781E97F9F0BBD8A387DC262D6753470C1E94E82/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/16131792788268600850/7781E97F9F0BBD8A387DC262D6753470C1E94E82/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/11289320326031098578/457702F90C893A575CDE11893F4153B79047F62C/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/11821151925073464107/9E36658E995E6DF89656B8AC08A6DE1E9012153D/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/17019620198737922200/788DA96ACB1A6F4EDA239CFF5DB172993789F964/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/11694719448411764712/5D5936EF085D7EA20F6337D64FEB8D04986F4DB0/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/10919804903180245685/D7C8D9DD0275D7314180AD6CC50AFB774329AFD9/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/14597128645114036500/7B341981610B388924E541C054D5AE3454F12BC0/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12074825820787864696/2DFD3813A632365CB936C1391F54AC18454AC68F/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/15098926442338846931/C3510EAA07EF98728EE00EFAC3461E32D32A78AE/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/15052557997717702882/1CD2788C32EB28A7145FC8EFC7142CC30027A67E/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/13606331208627896180/25A5E8BA8DC5D6A65CB97870A4AE3134536CB977/
+[2026-12-13 15:21:46.828] [INFO] [SteamWorkshopItemDetails] Downloading preview texture from https://images.steamusercontent.com/ugc/12093409005933082635/31504DF85C0F3AA06059E3B6F3E2EF30F355CA6D/
+[2026-12-13 15:21:46.837] [INFO] [BackendTransportManager] Dropped message playerAuthenticateRequest: Not connected to the backend
+[2026-12-13 15:21:46.842] [WARNING] [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:21:46.857] [INFO] [SocketIOBackendTransport] WebSocket connected
+[2026-12-13 15:21:46.899] [INFO] [SteamWebApiTicketCache] Using cached web API auth ticket (age 18 minutes, 18 seconds)
+[2026-12-13 15:21:46.912] [INFO] [BackendTransportManager] Sending request message playerAuthenticateRequest ({"ticket":"140000002C03985234116359F0C8C33F01001001A9B31E6B1800000001000000050000002E0E5DC243CFC92C5A63000002000000B80000003800000004000000F0C8C33F0100100164AF2D00850AC63E0D59391A00000000E4D4166B6484326B0100584110000100601F350000000000835762B2703D274D5B0D509F9173DC51821B8A84A390A65B677318A635C13A0A72B37A57EE7D86B9DD2E69B4A73D07EC6A7BF9E550D705778E99FC2CB8FA6471EFE42D08E01E2E053BD3F2428389600A476ED0C907B45C9ECE0CEB48B0AC7A30E9A8459863E12F1A67B325936E328989CDD66102299C54B01A86FAE7303777C0FD7F0000C00BE1AE5202000008189CAA52020000A006038652020000A006038652020000A006038652020000E0F2EEBFB50000000200000000000000800312B05202000002000000000000000001EA0552020000D0F3EEBFB5000000F7993B05FD7F0000C001E1AF5202000090C03406FD7F0000180512B05202000036908305FD7F00000041707049442032513C38D0FD7F000020189CAA5202000028189CAA52020000581B9CAA52020000BF7BFF21D550000020F8EFBFB500000001000000000000000001FF21D5500000C0E51326FD7F0000003C06BC520200002809E105FD7F0000EC09C8BB5202000004000000000000000001E105FD7F0000C08B8205FD7F0000C0E51326FD7F00005E100926FD7F0000010000000000000008189CAA52020000800A2186520200000008F986520200000008F98652020000513C38D0FD7F00000400000000000000B0EFEEBFB500000004000000000000000001E105FD7F00008096980000000000000000000000000010663406FD7F00008007C8BB520200008007C8BB52020000065738D0FD7F000000EBEEBFB500000002000000000000009EB41DC934F000001A9F8205FD7F000000565D250F000000000000000000000001693406FD7F00006045E9AF52020000C0556BB05202000010663406FD7F0000E0693406FD7F0000020000000000000002000000000000006A7C8405FD7F00000000000000000000F6878405FD7F0000010000000000000010663406FD7F000000000000000000008096980000000000EC09C8BB520200000F0000000000000010663406FD7F00008007C8BB520200000500000000000000AEC18205FD7F00002B565D250F0000008007C8BB520200008007C8BB52020000050000000000000000000000000000000100000000000000EC09C8BB52020000010000000000000020F2EEBFB5000000E04A8405FD7F00002CC398010000000020F2EEBFB50000008007C8BB52020000DF0D0926FD7F00009493E80482CAB6002CC39801000000000F77FF21D5500000F8C11805FD7F00004000000000000000B97F0726FD7F000080F7EEBFB5000000C0E51326FD7F00000008F98652020000084472BFBD6E41AE0000000052020000000000000000000000000000B5000000000000000000000080F7EEBFB500000003F29105FD7F000080F7EEBFB5000000000000000000000080F7EEBFB5000000BE468305FD7F000080F7EEBFB5000000BE468305FD7F000080F7EEBFB5000000800A21865202000080F7EEBFB50000002B958305FD7F000080F7EEBFB50000002B958305FD7F0000D001BABC52020000CB690E05FD7F0000C0633406FD7F000006000000000000000000BABC52020000B8F8EFBFB5000000500405B652020000000730BB520200007801BABC52020000ACF35905FD7F0000700836B052020000700836B052020000A9F2EEBFB500000060000000000000004001E2AF52020000800330BB52020000800330BB520200003C0000007A000000F05E6BB05202008002000000000000000001000081000000C00DBAB952020080C0E51326FD7F00005E100926FD7F0000130000000000008008189CAA520200000000000000000000400DB18752020000400DB18752020000CEC61C6B0000000002000000000000006000000000000000020000000000000000010000520200007801BABC52020000010000000000000000000000000000006EF55905FD7F000000AF2D0000000000500405B6520200000000000000000000E06FEA05FD7F000001000000000000000629CB05FD7F00007801BABC520200000000BABC520200000629CB05FD7F000086DB5905FD7F00000000BABC520200001874EA05FD7F000064AF2D00000000000629CB05FD7F0000F873EA05FD7F000000000000000000000001FEB5520200000001000000000000C0E51326FD7F00005E100926FD7F0000020000000000000008189CAA52020000E600000000000000B80B26B052020000B80B26B0520200005E100926FD7F0000000000000000000008189CAA5202000000000000000000000001FEB5FD7F00009029DFB45202000060F7EFBFB50000000500000000000000020000000000000000010000000000000001132600000000C0E51326FD7F00005E100926FD7F0000030000000000000006000000000000000001000000000000DF0D0926FD7F0000A00855BC520200005E100926FD7F0000EF6AFF21D550000008189CAA520200001800000000000000B97F0726FD7F00000000000000000000C0E51326FD7F0000400DB187520200000200000000000000000100000000000000010000FD7F0000600854BC520200005E100926FD7F00000400000000000000F4E47005FD7F000000000000000000001808F98652020000600854BC52020000BAF6358809610C9A0008F986520200001808F986520200000000000000000000C6DC7005FD7F0000003E0D190F0000006B557005FD7F0000225A9127000000006B557005FD7F0000000000000000000038829105FD7F000030F6EEBFB500000000F6EEBFB50000000800000000000000DF0D0926FD7F000007072ABB52020000A00F25BC52020000FF6BFF21D5500000CA290826FD7F00000400000000000000CA290826FD7F000000010000000000009B95D104FD7F000034F6EEBFB5000000DA9AAEAFFD7F00000EAB1DC934F00000C74B8305FD7F000028F6EEBFB50000001B5C7005FD7F0000DA9AAEAF5202000028F6EEBFB500000039F6EEBFB50000005FD59905FD7F000036F6EEBFB500000036F6EEBFB50000000000000000000000DF013B0500000000000000000000000008A2B4C5BC0208DAB5BAFD0A18020000000000000000000000000000000000000000000000000000000000000000000064000000000000800000000000000000000000000000000001000000000000000000000000000000000000000000000080F7EEBFB5000000000000000000000036908305FD7F0000FFFFFFFFD55000000000000000000000000000000000000085910726FD7F0000010855BC520200002000000000000000E0129985520200000E000000FD7F00000008F986520200000000000000000100B8F8EFBFB5000000003FE1AF52020000800A218652020000FC538305FD7F000080F7EEBFB5000000000000000000000080040000000000000100000000000000E045E9AF5202000000181FBF","version":1572})
+[2026-12-13 15:21:46.966] [INFO] Repeated 1 more times within 1 s: [ToasterReskinLoader] [QoL] MainMenuButtons.RebuildButtons: quickJoin=False browser=False
+[2026-12-13 15:21:47.024] [INFO] [SoundModWorkshop] Preloaded 26 sound clip(s).
+[2026-12-13 15:21:47.503] [INFO] [BackendTransportManager] Received response to message playerAuthenticateRequest ([{"success":false,"errorData":{"message":"Invalid ticket"}}])
+[2026-12-13 15:21:47.505] [WARNING] [SteamWebApiTicketCache] Cached web API auth ticket rejected after 18 minutes, 18 seconds: Invalid ticket
+[2026-12-13 15:21:47.507] [INFO] [SteamIntegrationManager] Requesting web API auth ticket
+[2026-12-13 15:21:48.878] [INFO] [BackendTransportManager] Sending request message playerAuthenticateRequest ({"ticket":"140000007DC10226AB3DF7EDF0C8C33F01001001A9B31E6B1800000001000000050000009927928EA90ACB81962D110004000000B80000003800000004000000F0C8C33F0100100164AF2D00850AC63E0D59391A00000000E4D4166B6484326B0100584110000100601F350000000000835762B2703D274D5B0D509F9173DC51821B8A84A390A65B677318A635C13A0A72B37A57EE7D86B9DD2E69B4A73D07EC6A7BF9E550D705778E99FC2CB8FA6471EFE42D08E01E2E053BD3F2428389600A476ED0C907B45C9ECE0CEB48B0AC7A30E9A8459863E12F1A67B325936E328989CDD66102299C54B01A86FAE7303777C0FD7F0000600BE8AE52020000B1000926FD7F0000C00933B052020000000099AF520200000000000000000000E0F2EEBFB50000000000000000000000000099AF52020000980199AF52020000700199AF52020000D0F3EEBFB5000000F7993B05FD7F0000103B68B05202000090C03406FD7F0000980199AF5202000036908305FD7F00005B417070494420323337313039305D20434150494A6F6252657175657374557365725374617473202D207265636569766564206572726F7220274661696C75726527202832292066726F6D2073657276657200B0520200008025EA05FD7F0000E0EFEEBFB500000004000000000000000001000000000000A00A7D8652020000C0E51326FD7F00005E100926FD7F0000000000000000000008189CAA52020000C00F33B052020000C0021ABA52020000C0021ABA52020000DF0D0926FD7F00000400000000000000C0080AB152020000040000000000000000010000B50000008025EA05FD7F000070F3EEBFB50000006EB11DC934F0000019F0EEBFB500000008F0EEBFB50000001B5C7005FD7F0000A00A7D8652020000B1000926FD7F0000C0E51326FD7F0000FC848705FD7F000008F0EEBFB500000008F0EEBFB50000000000000000000000000000000000000000000000000000000000000000000000000000000000000045910726FD7F0000000000000000000010F1EEBFB50000000000000000000000640000000000008010F1EEBFB500000084378305FD7F00008EB11DC934F000000200000000000000010099AF5202000002000000000000000001EEBFB5000000B99D0A05FD7F0000C0E51326FD7F00005E100926FD7F0000020000000000000008189CAA52020000FE0100000000000080057D865202000080057D86520200000300000000000000000100000000000000000000007F0000C0E51326FD7F00005E100926FD7F0000000000000000000008189CAA52020000E0F4EEBFB5000000DF0D0926FD7F0000002D74865202000000010000000000000F77FF21D55000005E100926FD7F00004000000000000000B97F0726FD7F000080F7EEBFB5000000C0E51326FD7F0000C0021ABA520200000000000000000000020000000000000000000000000000000200000000000000000100003700000080F7EEBFB500000003F29105FD7F000080F7EEBFB50000000000000000000000030000000000000008189CAA5202000080F7EEBFB5000000BE468305FD7F000080F7EEBFB5000000C00F33B052020000C0E51326FD7F0000513C38D0FD7F000080F7EEBFB50000002B958305FD7F00005400000000000000C044F4AF52020000C044F4AF5202000000010000000000000001FF21D55000000D0000000000000000006AB052020000393E38D0FD7F0000C0E51326FD7F00008003000000000000C0E51326FD7F0000020000000000000000019CAA52020000DF0D0926FD7F0000A00A7D86520200005E100926FD7F0000DF68FF21D550000008189CAA5202000030F5EEBFB5000000020000000000000000017D86520200005E100926FD7F0000C0E51326FD7F00005E100926FD7F0000020000000000000008189CAA520200000000000000000000000B7D8652020000000B7D8652020000B97F0726FD7F000002000000000000000001000000000000020000000000000000017D86520200004D040000000000000000000000000000101BD8A952020000004118AF52020000E0F4EEBFB5000000F2A54805FD7F0000002D74865202000012000000000000000001EEBFB5000000012D748652020000000052BB520200005E100926FD7F0000A05869B05202000008189CAA52020000402168B052020000000052BB52020000000052BB5202000080734005FD7F000012000000000000005E100926FD7F000012000000000000000001EEBF52020000B401000000000000000052BB52020000000052BB5202000008189CAA520200001200000000000000401511B0520200001200000000000000000199AFFD7F00000D0000000000000008189CAA520200000D000000000000000001000052020000000B7D865202000008189CAA52020000020000000000000060017E865202000002000000000000000001B736FD7F00000200000000000000020000000000000000010000000000000001F6A9FD7F000000017E8652020000DF0D0926FD7F000000011326FD7F000008189CAA52020000EF6AFF21D550000000017E86520200001800000000000000B97F0726FD7F00000000000000000000C0E51326FD7F0000000B7D865202000000010000FD7F000002000000000000000000000000000000020000000000000000011326000000000400000000000000F4E47005FD7F00000000000000000000D8021ABA5202000060017E86520200005E100926FD7F0000C0021ABA52020000D8021ABA520200000000000000000000C6DC7005FD7F000060017E86520200000C000000000000006AADFC8C000000006B557005FD7F0000000000000000000038829105FD7F000030F6EEBFB500000000F6EEBFB50000000800000000000000704838D0FD7F00000000000000000000E045E9AF52020000402168B052020000C0E51326FD7F000020F7EFBFB5000000CA290826FD7F00000001F5AF520200009B95D104FD7F000034F6EEBFB5000000FAD4FFE4FD7F00000EAB1DC934F00000C74B8305FD7F000028F6EEBFB50000001B5C7005FD7F0000FAD4FFE45202000028F6EEBFB500000039F6EEBFB5000000B1000926FD7F000036F6EEBFB500000036F6EEBFB50000000000000000000000000099AF00000000000000000000000008EADAF2E70808FAA9FFA70E18050000000000000000000000000000000000000000000000000000000000000000000064000000000000800000000000000000000000000000000001000000000000000000000000000000000000000000000080F7EEBFB5000000000000000000000036908305FD7F0000FFFFFFFF7611C047000000000000000000000000000000002000000000000000010099AF52020000A0F7EEBFB5000000A02B7486520200000E000000FD7F0000C0021ABA520200000000000000000100B8F8EFBFB5000000402168B052020000C00F33B052020000FC538305FD7F000080F7EEBFB5000000000000000000000080040000000000000100000000000000E045E9AF520200008019F9BB","version":1572})
+[2026-12-13 15:21:49.125] [INFO] [BackendTransportManager] Received message playerData (["playerData",{"player":{"steamId":"76561199030061296","username":"dillas","number":8,"usernameChangedAt":1792680769000,"usernameLockedUntil":null,"supporterLevel":0,"mmr":1113,"adminLevel":0,"items":[{"id":22214,"itemId":3072},{"id":22215,"itemId":3074},{"id":22216,"itemId":3075},{"id":22217,"itemId":3073},{"id":22218,"itemId":3076},{"id":22281,"itemId":2595},{"id":22415,"itemId":2585},{"id":22590,"itemId":2571},{"id":22592,"itemId":2570},{"id":26159,"itemId":3079},{"id":26160,"itemId":3082},{"id":26460,"itemId":2596},{"id":26461,"itemId":3084},{"id":26462,"itemId":3080},{"id":26466,"itemId":3085},{"id":26467,"itemId":3077},{"id":26468,"itemId":3078},{"id":26469,"itemId":3081},{"id":26470,"itemId":3083}],"mutes":[],"bans":[],"cooldowns":[{"id":188189,"matchId":"62e0de0a-32b9-4df5-95b5-10e09742044e","issuedAt":1796325911000,"expiresAt":1796326511000},{"id":161994,"matchId":"ebb3b029-61b8-42e3-a413-f5a2bf3a26c9","issuedAt":1793652211000,"expiresAt":1793655811000},{"id":159057,"matchId":"86e819b1-834a-423f-a3ec-4c78eb652ff5","issuedAt":1793477973000,"expiresAt":1793478573000},{"id":133345,"matchId":"2ea94694-578d-4f30-9fa5-fefa08d91765","issuedAt":1792105509000,"expiresAt":1792106109000},{"id":112490,"matchId":"cb832026-788e-4827-befe-6274aa3225f0","issuedAt":1789411742000,"expiresAt":1789412342000}],"patreonLink":{"supporterLevel":0,"linkedAt":1797017627000}}}])
+[2026-12-13 15:21:49.133] [INFO] [SteamIntegrationManager] GotLaunchCommandLine:  (1)
+[2026-12-13 15:21:49.134] [WARNING] [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:21:49.173] [INFO] [BackendTransportManager] Received message playerPartyData (["playerPartyData",{"party":null}])
+[2026-12-13 15:21:49.177] [INFO] [BackendTransportManager] Received message playerGroupData (["playerGroupData",{"group":null}])
+[2026-12-13 15:21:49.177] [INFO] [BackendTransportManager] Received message playerLineupServerData (["playerLineupServerData",{"lineupServer":null}])
+[2026-12-13 15:21:49.177] [INFO] [BackendTransportManager] Received message playerOwnedServersData (["playerOwnedServersData",{"ownedServers":[]}])
+[2026-12-13 15:21:49.192] [INFO] [BackendTransportManager] Received response to message playerAuthenticateRequest ([{"success":true}])
+[2026-12-13 15:21:49.194] [INFO] [BackendTransportManager] Sending request message playerSetMaxRttRequest ({"maxRtt":50})
+[2026-12-13 15:21:49.198] [INFO] [SteamWebApiTicketCache] Web API auth ticket accepted (age 4 milliseconds)
+[2026-12-13 15:21:49.216] [INFO] [BackendTransportManager] Received response to message playerSetMaxRttRequest ([{"success":true}])
+[2026-12-13 15:22:52.130] [INFO] [BackendTransportManager] Sending request message playerGetStatisticsRequest (null)
+[2026-12-13 15:22:52.154] [INFO] [BackendTransportManager] Received response to message playerGetStatisticsRequest ([{"success":true,"data":{"statistics":{"playerManager":{"playerCount":810},"serverManager":{"listedServerCount":287,"listedServerPresentPlayerCount":371,"lineupPlayerCount":178},"matchmakingManager":{"groupPlayerCount":22,"pools":[{"id":"3v3","averageGroupLifetime":103181.625,"groupPlayerCount":19},{"id":"4v4","averageGroupLifetime":null,"groupPlayerCount":0},{"id":"5v5","averageGroupLifetime":278012.5,"groupPlayerCount":12},{"id":"6v6","averageGroupLifetime":null,"groupPlayerCount":0}]}}}}])
+[2026-12-13 15:22:52.634] [INFO] [BackendTransportManager] Sending request message playerGetServerBrowserEndPointsRequest (null)
+[2026-12-13 15:22:52.659] [INFO] [BackendTransportManager] Received response to message playerGetServerBrowserEndPointsRequest ([{"success":true,"data":{"endPoints":[{"ipAddress":"159.194.198.73","port":7771},{"ipAddress":"5.252.102.139","port":38700},{"ipAddress":"178.156.214.86","port":30620},{"ipAddress":"178.156.214.86","port":30619},{"ipAddress":"185.150.190.182","port":5685},{"ipAddress":"68.148.129.33","port":30609},{"ipAddress":"216.238.103.84","port":36609},{"ipAddress":"207.2.123.17","port":7703},{"ipAddress":"207.2.123.17","port":7708},{"ipAddress":"207.2.123.17","port":7701},{"ipAddress":"207.2.123.17","port":7707},{"ipAddress":"178.63.155.133","port":5611},{"ipAddress":"155.212.133.79","port":7783},{"ipAddress":"94.237.24.73","port":40081},{"ipAddress":"134.41.244.74","port":30610},{"ipAddress":"216.238.103.84","port":7777},{"ipAddress":"136.148.215.76","port":30609},{"ipAddress":"136.148.215.252","port":30609},{"ipAddress":"85.198.102.48","port":7774},{"ipAddress":"85.198.102.48","port":7771},{"ipAddress":"85.198.102.48","port":7773},{"ipAddress":"85.198.102.48","port":7776},{"ipAddress":"85.198.102.48","port":7772},{"ipAddress":"85.198.102.48","port":7775},{"ipAddress":"45.63.74.135","port":30609},{"ipAddress":"45.63.74.135","port":30612},{"ipAddress":"45.63.74.135","port":30611},{"ipAddress":"64.177.14.43","port":30610},{"ipAddress":"64.177.14.43","port":30611},{"ipAddress":"64.177.14.43","port":30612},{"ipAddress":"64.177.54.123","port":30610},{"ipAddress":"64.177.54.123","port":30609},{"ipAddress":"104.238.154.67","port":30610},{"ipAddress":"104.238.154.67","port":30609},{"ipAddress":"172.93.103.105","port":5593},{"ipAddress":"203.12.2.19","port":25594},{"ipAddress":"203.12.2.19","port":25592},{"ipAddress":"70.55.145.114","port":7777},{"ipAddress":"212.147.245.255","port":40439},{"ipAddress":"185.47.142.98","port":30609},{"ipAddress":"185.47.142.226","port":30609},{"ipAddress":"80.240.29.17","port":30609},{"ipAddress":"23.233.222.162","port":30610},{"ipAddress":"94.237.29.107","port":40132},{"ipAddress":"139.99.209.165","port":20000},{"ipAddress":"185.218.195.24","port":30609},{"ipAddress":"216.238.103.84","port":7809},{"ipAddress":"64.177.123.104","port":30609},{"ipAddress":"69.255.231.107","port":30609},{"ipAddress":"94.250.204.153","port":7708},{"ipAddress":"94.250.204.153","port":7714},{"ipAddress":"94.250.204.153","port":7704},{"ipAddress":"94.250.204.153","port":7712},{"ipAddress":"94.250.204.153","port":7710},{"ipAddress":"94.250.204.153","port":7706},{"ipAddress":"94.250.204.153","port":7702},{"ipAddress":"94.250.204.153","port":7700},{"ipAddress":"108.61.194.185","port":30618},{"ipAddress":"108.61.194.185","port":30619},{"ipAddress":"108.61.194.185","port":30613},{"ipAddress":"108.61.194.185","port":30616},{"ipAddress":"108.61.194.185","port":30611},{"ipAddress":"108.61.194.185","port":30612},{"ipAddress":"108.61.194.185","port":30609},{"ipAddress":"108.61.194.185","port":30621},{"ipAddress":"108.61.194.185","port":30620},{"ipAddress":"108.61.194.185","port":30617},{"ipAddress":"108.61.194.185","port":30610},{"ipAddress":"70.30.116.5","port":7787},{"ipAddress":"70.30.116.5","port":7780},{"ipAddress":"70.30.116.5","port":7783},{"ipAddress":"70.30.116.5","port":7788},{"ipAddress":"70.30.116.5","port":7781},{"ipAddress":"70.30.116.5","port":7784},{"ipAddress":"70.30.116.5","port":7782},{"ipAddress":"70.30.116.5","port":7786},{"ipAddress":"204.126.11.252","port":30609},{"ipAddress":"77.236.211.187","port":30623},{"ipAddress":"77.236.211.187","port":30609},{"ipAddress":"77.236.211.187","port":30631},{"ipAddress":"77.236.211.187","port":30621},{"ipAddress":"77.236.211.187","port":30615},{"ipAddress":"77.236.211.187","port":30627},{"ipAddress":"77.236.211.187","port":30625},{"ipAddress":"77.236.211.187","port":30629},{"ipAddress":"77.236.211.187","port":30619},{"ipAddress":"77.236.211.187","port":30613},{"ipAddress":"77.236.211.187","port":30611},{"ipAddress":"216.146.25.22","port":7700},{"ipAddress":"175.141.77.58","port":30612},{"ipAddress":"136.244.81.84","port":30612},{"ipAddress":"45.63.74.135","port":30610},{"ipAddress":"193.239.237.27","port":7700},{"ipAddress":"193.239.237.27","port":7710},{"ipAddress":"23.175.41.232","port":7809},{"ipAddress":"23.175.41.232","port":7777},{"ipAddress":"207.2.123.17","port":7704},{"ipAddress":"64.177.14.43","port":30609},{"ipAddress":"149.28.12.104","port":7777},{"ipAddress":"146.59.68.220","port":5521},{"ipAddress":"5.252.102.139","port":38701},{"ipAddress":"139.99.209.165","port":20001},{"ipAddress":"139.99.209.165","port":20002},{"ipAddress":"104.205.232.229","port":8888},{"ipAddress":"78.40.210.102","port":7778},{"ipAddress":"77.42.24.64","port":30186},{"ipAddress":"77.42.24.64","port":33764},{"ipAddress":"77.42.24.64","port":33920},{"ipAddress":"78.40.210.102","port":7779},{"ipAddress":"78.40.210.113","port":7778},{"ipAddress":"155.212.133.79","port":7771},{"ipAddress":"194.156.119.27","port":7776},{"ipAddress":"155.212.133.79","port":7772},{"ipAddress":"194.156.119.27","port":7783},{"ipAddress":"155.212.133.79","port":7773},{"ipAddress":"155.212.133.79","port":7774},{"ipAddress":"194.156.119.27","port":7779},{"ipAddress":"155.212.133.79","port":7775},{"ipAddress":"194.156.119.27","port":7780},{"ipAddress":"194.156.119.27","port":7781},{"ipAddress":"194.156.119.27","port":7782},{"ipAddress":"88.198.230.176","port":30609},{"ipAddress":"148.251.238.90","port":37899},{"ipAddress":"148.251.238.90","port":36356},{"ipAddress":"148.251.238.90","port":38982},{"ipAddress":"148.251.238.90","port":37202},{"ipAddress":"148.251.238.90","port":31698},{"ipAddress":"148.251.238.90","port":38828},{"ipAddress":"148.251.238.90","port":39553},{"ipAddress":"148.251.238.90","port":30098},{"ipAddress":"148.251.238.90","port":37799},{"ipAddress":"148.251.238.90","port":30824},{"ipAddress":"104.238.167.88","port":7778},{"ipAddress":"148.251.238.90","port":30252},{"ipAddress":"104.238.167.88","port":7776},{"ipAddress":"148.251.238.90","port":32082},{"ipAddress":"148.251.238.103","port":7762},{"ipAddress":"148.251.238.103","port":7362},{"ipAddress":"148.251.238.103","port":7782},{"ipAddress":"148.251.238.103","port":35713},{"ipAddress":"148.251.238.103","port":36547},{"ipAddress":"148.251.238.103","port":36474},{"ipAddress":"45.77.143.85","port":7782},{"ipAddress":"70.34.217.53","port":7778},{"ipAddress":"70.34.217.53","port":7776},{"ipAddress":"217.182.197.89","port":7002},{"ipAddress":"217.182.197.89","port":7001},{"ipAddress":"217.182.197.89","port":7015},{"ipAddress":"45.77.143.85","port":7778},{"ipAddress":"217.182.197.89","port":7010},{"ipAddress":"45.77.143.85","port":7776},{"ipAddress":"217.182.197.89","port":7016},{"ipAddress":"217.182.197.89","port":7011},{"ipAddress":"217.182.197.89","port":7020},{"ipAddress":"217.182.197.89","port":7019},{"ipAddress":"80.47.229.124","port":34640},{"ipAddress":"80.47.229.124","port":37060},{"ipAddress":"62.100.204.178","port":33358},{"ipAddress":"62.100.204.178","port":32342},{"ipAddress":"139.99.209.165","port":20004},{"ipAddress":"209.222.101.211","port":5630},{"ipAddress":"148.251.238.103","port":7760},{"ipAddress":"148.251.238.103","port":7766},{"ipAddress":"148.251.238.103","port":7757},{"ipAddress":"74.50.94.238","port":5506},{"ipAddress":"5.104.86.7","port":39556},{"ipAddress":"50.99.202.3","port":30609},{"ipAddress":"78.40.210.103","port":30609},{"ipAddress":"45.63.71.239","port":7777},{"ipAddress":"104.223.8.252","port":5521},{"ipAddress":"94.237.101.107","port":30609},{"ipAddress":"5.161.137.136","port":30609},{"ipAddress":"104.245.107.86","port":5527},{"ipAddress":"160.22.109.118","port":30609},{"ipAddress":"139.99.209.165","port":20006},{"ipAddress":"94.237.85.211","port":30609},{"ipAddress":"104.250.148.170","port":5585},{"ipAddress":"104.243.40.52","port":5197},{"ipAddress":"169.197.85.197","port":5369},{"ipAddress":"104.243.44.112","port":5521},{"ipAddress":"103.100.36.198","port":21000},{"ipAddress":"152.89.76.158","port":35289},{"ipAddress":"152.89.76.158","port":33248},{"ipAddress":"152.89.76.158","port":36005},{"ipAddress":"152.89.76.158","port":38505},{"ipAddress":"152.89.76.158","port":39612},{"ipAddress":"152.89.76.158","port":30944},{"ipAddress":"152.89.76.158","port":36842},{"ipAddress":"152.89.76.158","port":35672},{"ipAddress":"152.89.76.158","port":39761},{"ipAddress":"78.67.21.55","port":30609},{"ipAddress":"64.177.56.9","port":7780},{"ipAddress":"64.177.56.9","port":7778},{"ipAddress":"64.177.56.9","port":7776},{"ipAddress":"104.238.135.151","port":7780},{"ipAddress":"104.238.135.151","port":7782},{"ipAddress":"104.238.135.151","port":7778},{"ipAddress":"104.238.135.151","port":7776},{"ipAddress":"96.30.199.70","port":7782},{"ipAddress":"96.30.199.70","port":7778},{"ipAddress":"96.30.199.70","port":7776},{"ipAddress":"207.2.123.17","port":7705},{"ipAddress":"148.251.238.90","port":34554},{"ipAddress":"207.2.123.17","port":7702},{"ipAddress":"148.251.238.90","port":35274},{"ipAddress":"45.76.24.9","port":7778},{"ipAddress":"172.233.221.208","port":7777},{"ipAddress":"66.42.121.56","port":7780},{"ipAddress":"45.76.24.9","port":7776},{"ipAddress":"66.42.121.56","port":7778},{"ipAddress":"66.42.121.56","port":7776},{"ipAddress":"144.202.56.35","port":7776},{"ipAddress":"216.128.176.205","port":7776},{"ipAddress":"144.202.56.35","port":7778},{"ipAddress":"216.128.176.205","port":7782},{"ipAddress":"144.202.56.35","port":7782},{"ipAddress":"216.128.176.205","port":7778},{"ipAddress":"77.236.211.187","port":30617},{"ipAddress":"207.2.123.17","port":7706},{"ipAddress":"80.47.229.124","port":31757},{"ipAddress":"148.251.238.103","port":30359},{"ipAddress":"194.156.119.27","port":7778},{"ipAddress":"65.128.231.57","port":30609},{"ipAddress":"65.128.231.57","port":30610},{"ipAddress":"65.128.231.57","port":30612},{"ipAddress":"65.128.231.57","port":30611},{"ipAddress":"172.233.221.208","port":7779},{"ipAddress":"193.239.237.112","port":30609},{"ipAddress":"94.237.24.250","port":30697},{"ipAddress":"94.237.24.250","port":30699},{"ipAddress":"45.8.201.202","port":30611},{"ipAddress":"45.8.201.202","port":30609},{"ipAddress":"108.175.5.139","port":7777},{"ipAddress":"193.239.237.65","port":7710},{"ipAddress":"193.239.237.65","port":7709},{"ipAddress":"193.239.237.65","port":7700},{"ipAddress":"45.61.61.202","port":37874},{"ipAddress":"45.61.61.202","port":32815},{"ipAddress":"45.61.61.202","port":35998},{"ipAddress":"45.61.61.202","port":39094},{"ipAddress":"209.250.229.72","port":7776},{"ipAddress":"149.28.247.163","port":7776},{"ipAddress":"149.28.247.163","port":7778},{"ipAddress":"149.248.33.71","port":7778},{"ipAddress":"149.248.33.71","port":7776},{"ipAddress":"209.250.229.72","port":7778},{"ipAddress":"77.236.211.187","port":30633},{"ipAddress":"144.202.63.14","port":30612},{"ipAddress":"64.177.15.196","port":30610},{"ipAddress":"77.42.24.64","port":31553},{"ipAddress":"37.192.199.55","port":30610},{"ipAddress":"94.237.101.107","port":30610},{"ipAddress":"136.244.81.84","port":30611},{"ipAddress":"136.244.81.84","port":30609},{"ipAddress":"136.244.81.84","port":30610},{"ipAddress":"37.192.199.55","port":30611},{"ipAddress":"37.192.199.55","port":30612},{"ipAddress":"37.192.199.55","port":30609},{"ipAddress":"148.251.238.90","port":37285},{"ipAddress":"152.89.76.158","port":32225},{"ipAddress":"152.89.76.158","port":37929},{"ipAddress":"152.89.76.158","port":33427},{"ipAddress":"152.89.76.158","port":33343},{"ipAddress":"152.89.76.158","port":38097},{"ipAddress":"152.89.76.158","port":32336},{"ipAddress":"92.255.199.33","port":30609},{"ipAddress":"144.202.63.14","port":30613},{"ipAddress":"88.115.40.243","port":30609},{"ipAddress":"85.9.200.109","port":30609},{"ipAddress":"85.9.200.109","port":30610},{"ipAddress":"94.237.30.38","port":30609},{"ipAddress":"94.237.30.38","port":30610},{"ipAddress":"145.225.88.11","port":40314},{"ipAddress":"31.44.98.220","port":30609},{"ipAddress":"64.177.15.196","port":30611},{"ipAddress":"45.77.143.85","port":7780},{"ipAddress":"162.207.50.50","port":30609},{"ipAddress":"152.89.76.158","port":31894},{"ipAddress":"148.251.238.90","port":39526},{"ipAddress":"89.166.119.209","port":30609},{"ipAddress":"94.237.24.250","port":30620},{"ipAddress":"194.93.2.62","port":25167},{"ipAddress":"193.239.237.27","port":7704},{"ipAddress":"159.194.199.29","port":30609},{"ipAddress":"23.175.41.232","port":7787},{"ipAddress":"95.189.193.2","port":123},{"ipAddress":"193.42.124.28","port":7777}]}}])
+[2026-12-13 15:22:53.460] [INFO] [ConnectionManager] Starting client 85.9.200.109:30610
+[2026-12-13 15:22:53.462] [INFO] [JoinTicketRequester] Requesting join ticket for 85.9.200.109:30610
+[2026-12-13 15:22:53.462] [INFO] [BackendTransportManager] Sending request message playerJoinTicketRequest ({"ipAddress":"85.9.200.109","port":30610})
+[2026-12-13 15:22:53.486] [INFO] [BackendTransportManager] Received response to message playerJoinTicketRequest ([{"success":true,"data":{"ticket":"89eff954-5274-41f3-b25f-dbe99063fb67"}}])
+[2026-12-13 15:22:53.645] [INFO] [ConnectionManager] Connection rejected: MissingPassword (phase Connecting, transport ClosedByRemote)
+[2026-12-13 15:22:53.651] [INFO] [ToasterReskinLoader] [QoL] slot-queue: ConnectionRejected fired
+[2026-12-13 15:22:53.651] [INFO] [ToasterReskinLoader] [QoL] slot-queue: rejection code is MissingPassword (need ServerFull) — ignoring
+[2026-12-13 15:22:53.651] [INFO] [GameSceneManager] Loading scene locker_room
+[2026-12-13 15:22:53.716] [INFO] [CameraManager] Setting active camera to type LockerRoom
+[2026-12-13 15:22:53.716] [INFO] [ToasterReskinLoader] OnSceneLoaded: locker_room
+[2026-12-13 15:22:53.716] [INFO] [ToasterReskinLoader] Local player caches reset from switching to locker room
+[2026-12-13 15:22:53.733] [WARNING] [TCPPinger] Ping to 31.44.98.220:30609 failed: timed out
+[2026-12-13 15:22:53.733] [WARNING] [TCPPinger] Ping to 162.207.50.50:30609 failed: timed out
+[2026-12-13 15:22:53.802] [WARNING] [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:22:53.889] [INFO] [CameraManager] Enabling camera of type LockerRoom
+[2026-12-13 15:22:54.199] [INFO] [BackendTransportManager] Received response to message playerJoinTicketRequest ([{"success":true,"data":{"ticket":"24d41577-1d90-4d52-af06-2c04372c82b5"}}])
+[2026-12-13 15:22:54.286] [INFO] [ConnectionManager] Connection rejected: MissingMods (phase Connecting, transport ClosedByRemote)
+[2026-12-13 15:22:54.299] [INFO] [oomtm450_stats] Enabling...
+[2026-12-13 15:22:54.299] [WARNING] [oomtm450_stats] Server game version is 1572.5 and not 1572 !
+[2026-12-13 15:22:54.333] [INFO] [oomtm450_stats] Enabled.
+[2026-12-13 15:22:54.333] [INFO] [oomtm450_stats] Setting client sided config.
+[2026-12-13 15:22:54.334] [INFO] [oomtm450_stats] Client config read.
+[2026-12-13 15:22:54.335] [INFO] [oomtm450_stats] Wrote client config : {
+  "LogInfo": true,
+  "LogClientSideStats": false
+}
+[2026-12-13 15:22:54.335] [INFO] [oomtm450_stats] Subscribing to events.
+[2026-12-13 15:22:54.384] [INFO] [MaxPractice] MaxPracticePlugin constructed
+[2026-12-13 15:22:54.391] [INFO] [MaxPractice] Config loaded successfully
+[2026-12-13 15:22:54.490] [WARNING] [TCPPinger] Ping to 78.67.21.55:30609 failed: timed out
+[2026-12-13 15:22:54.500] [INFO] [MaxPractice] Stick blade floor clamp is now sheet-aware (2 site(s)).
+[2026-12-13 15:22:54.540] [INFO] [MaxPractice] Added PracticeManager, WarmupGoalDetector, and YoyoManager components
+[2026-12-13 15:22:54.566] [INFO] [MaxPractice] Patched PlayerBody.FixedUpdate (infinite stamina)
+[2026-12-13 15:22:54.589] [INFO] [MaxPractice] Patched GameManager.Server_Tick (warmup pause)
+[2026-12-13 15:22:54.589] [INFO] [MaxPractice] Enabled and patched
+[2026-12-13 15:22:54.590] [INFO] Repeated 1 more times within 1 s: [ConnectionManager] Starting client 85.9.200.109:30610
+[2026-12-13 15:22:54.590] [INFO] [ConnectionManager] Starting client 85.9.200.109:30610
+[2026-12-13 15:22:54.590] [INFO] Repeated 1 more times within 1 s: [JoinTicketRequester] Requesting join ticket for 85.9.200.109:30610
+[2026-12-13 15:22:54.590] [INFO] [JoinTicketRequester] Requesting join ticket for 85.9.200.109:30610
+[2026-12-13 15:22:54.590] [INFO] Repeated 1 more times within 1 s: [BackendTransportManager] Sending request message playerJoinTicketRequest ({"ipAddress":"85.9.200.109","port":30610})
+[2026-12-13 15:22:54.590] [INFO] [BackendTransportManager] Sending request message playerJoinTicketRequest ({"ipAddress":"85.9.200.109","port":30610})
+[2026-12-13 15:22:54.590] [INFO] [ToasterReskinLoader] [EnableTiming] mod '3646785422': 209 ms (ok=True)
+[2026-12-13 15:22:54.590] [INFO] [ToasterReskinLoader] [EnableTiming] mod '3798772890': 254 ms (ok=True)
+[2026-12-13 15:22:54.590] [INFO] [ToasterReskinLoader] [EnableTiming] mod '3561076649': 298 ms (ok=True)
+[2026-12-13 15:22:54.590] [INFO] [ToasterReskinLoader] [QoL] slot-queue: rejection code is MissingMods (need ServerFull) — ignoring
+[2026-12-13 15:22:54.916] [INFO] [BackendTransportManager] Received response to message playerJoinTicketRequest ([{"success":true,"data":{"ticket":"2d6daac3-1136-46e3-9975-715fc44f72e5"}}])
+[2026-12-13 15:22:54.916] [INFO] Repeated 1 more times within 1 s: [CameraManager] Setting active camera to type LockerRoom
+[2026-12-13 15:22:54.916] [INFO] Repeated 1 more times within 1 s: [ToasterReskinLoader] OnSceneLoaded: locker_room
+[2026-12-13 15:22:54.916] [INFO] Repeated 1 more times within 1 s: [GameSceneManager] Loading scene locker_room
+[2026-12-13 15:22:54.916] [INFO] Repeated 1 more times within 1 s: [ToasterReskinLoader] Local player caches reset from switching to locker room
+[2026-12-13 15:22:54.916] [INFO] Repeated 1 more times within 1 s: [ToasterReskinLoader] [QoL] slot-queue: ConnectionRejected fired
+[2026-12-13 15:22:54.916] [INFO] Repeated 1 more times within 1 s: [CameraManager] Enabling camera of type LockerRoom
+[2026-12-13 15:22:54.916] [WARNING] Repeated 2 more times within 1 s: [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:22:54.960] [WARNING] [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:22:55.015] [INFO] [GameSceneManager] Client started scene synchronization
+[2026-12-13 15:22:55.080] [INFO] [ToasterReskinLoader] OnSceneLoaded: level_default
+[2026-12-13 15:22:55.102] [WARNING] [ToasterReskinLoader] [Puck] Vanilla path puck/Puck missing; resolved body mesh via fallback: 'puck'. Hierarchy:
+Puck(Clone)
+  Stick Colliders
+    Mesh
+  Ice Colliders
+    Mesh
+  Net Colliders
+    Sphere
+  Puck Trigger
+    Mesh
+  Sounds
+    Hit Ice
+    Hit Boards
+    Hit Goal Post
+    Wind
+  Puck Verticality Indicator
+    Plane [MeshRenderer] [MeshFilter]
+  puck [MeshRenderer] [MeshFilter]
+
+[2026-12-13 15:22:55.114] [INFO] [PuckRegistry] Added puck position for phase Play
+[2026-12-13 15:22:55.114] [INFO] [PuckRegistry] Added puck position for phase Warmup
+[2026-12-13 15:22:55.285] [WARNING] [TCPPinger] Ping to 204.126.11.252:30609 failed: timed out
+[2026-12-13 15:22:55.321] [INFO] [oomtm450_stats] Sent data "oomtm450_statsASKDATA" (1 bytes - 59 total bytes) to 0 with listener oomtm450_stats_client. Content : "1"
+[2026-12-13 15:22:55.327] [INFO] [ApplicationManager] Setting mouse visibility to False
+[2026-12-13 15:22:55.343] [INFO] [ToasterReskinLoader] [Emotes] Server set: 0 emotes from Puck Senior League, personal emotes allowed.
+[2026-12-13 15:22:55.394] [INFO] [CameraManager] Setting active camera to type Cinematic
+[2026-12-13 15:22:55.394] [INFO] [CameraManager] Enabling camera of type Cinematic
+[2026-12-13 15:22:55.395] [INFO] [BackendTransportManager] Sending message playerServerJoined ({"ipAddress":"85.9.200.109","port":30610})
+[2026-12-13 15:22:55.396] [INFO] [oomtm450_stats] Received data "oomtm450_stats_MOD_VERSION" (6 bytes - 70 total bytes) from server. Content : "0.9.1a"
+[2026-12-13 15:22:55.396] [INFO] [oomtm450_stats] Received data "oomtm450_statsBATCHSOG" (19 bytes - 75 total bytes) from server. Content : "76561199030061296;0"
+[2026-12-13 15:22:55.398] [INFO] [oomtm450_stats] Received data "oomtm450_statsSTAR" (2 bytes - 50 total bytes) from server. Content : ";1"
+[2026-12-13 15:22:55.398] [INFO] [oomtm450_stats] Received data "oomtm450_statsSTAR" (2 bytes - 50 total bytes) from server. Content : ";2"
+[2026-12-13 15:22:55.398] [INFO] [oomtm450_stats] Received data "oomtm450_statsSTAR" (2 bytes - 50 total bytes) from server. Content : ";3"
+[2026-12-13 15:22:55.412] [INFO] [ApplicationManager] Setting mouse visibility to True
+[2026-12-13 15:22:55.469] [INFO] [SoundModWorkshop] Registered legacy-server message handlers. Reason: WaitForNetworkManagerAndRegister
+[2026-12-13 15:22:55.590] [INFO] [MaxPractice] Using the game's PuckShooter asset: 13 renderer(s), 0 collider(s), size 1,00 x 1,00 x 1,33 m, muzzle (0.00, 0.18, 0.75)
+[2026-12-13 15:22:55.591] [INFO] [MaxPractice] Using the game's Cone asset: 2 renderer(s), 0 collider(s), size 0,40 x 0,42 x 0,40 m
+[2026-12-13 15:22:55.594] [INFO] [MaxPractice] Mini net: copying 'Goal Blue' goalLossyScale=(1.00, 1.00, 1.00) goalPos=(0.00, 0.00, 40.95) goalRot=(0.00, 0.00, 0.00) MiniNetScale=0,275 arenaScale=(1.00, 1.00, 1.00)
+[2026-12-13 15:22:55.598] [INFO] [MaxPractice] Re-drawing 'Goal Frame' from the batch (submeshes 5..5 of 6, source=world).
+[2026-12-13 15:22:55.598] [INFO] [MaxPractice] Mini net: rebuilt 3 part(s), holderScale=(1.00, 1.00, 1.00) partBounds=(3.68, 1.75, 1.96)
+[2026-12-13 15:22:55.600] [INFO] [MaxPractice] Mini net: rebuilt 3 mesh part(s) from 'Goal Blue' at scale 0,28 -> 1,01 x 0,48 x 0,54 m
+[2026-12-13 15:22:55.607] [INFO] [MaxPractice] Prop wheel: the Mini Net slice shows the rink's own net.
+[2026-12-13 15:22:55.824] [WARNING] [TCPPinger] Ping to 70.55.145.114:7777 failed: timed out
+[2026-12-13 15:22:56.116] [INFO] Repeated 10 more times within 1 s: [PuckRegistry] Added puck position for phase Warmup
+[2026-12-13 15:22:56.160] [WARNING] [TCPPinger] Ping to 134.41.244.74:30610 failed: timed out
+[2026-12-13 15:23:02.891] [INFO] [CameraManager] Setting active camera to type RedPositionSelection
+[2026-12-13 15:23:02.891] [INFO] [CameraManager] Disabling camera of type Cinematic
+[2026-12-13 15:23:02.891] [INFO] [CameraManager] Enabling camera of type RedPositionSelection
+[2026-12-13 15:23:03.431] [INFO] [SoundFX] boards curves: force domain 0..30,0, volume range 1,00, pitch range 0,20
+[2026-12-13 15:23:03.432] [INFO] [SoundFX] sticktap curves: force domain 0..750,0, volume range 1,00, pitch range 0,20
+[2026-12-13 15:23:03.432] [INFO] [SoundFX] grunt curves: force domain 0..10,0, volume range 1,00, pitch range 0,15
+[2026-12-13 15:23:03.442] [INFO] [CameraManager] Setting active camera to type Player
+[2026-12-13 15:23:03.442] [INFO] [CameraManager] Disabling camera of type RedPositionSelection
+[2026-12-13 15:23:03.442] [INFO] [CameraManager] Enabling camera of type Player
+[2026-12-13 15:23:03.443] [WARNING] [PlayerHead] Tried to set invalid headgearID 537 for role Attacker
+[2026-12-13 15:23:03.452] [INFO] [MaxPractice] Practice sheets: 3 slot(s), Vertical layout, spacing 40,0 m (arena height x1,00), chunk sync not needed.
+[2026-12-13 15:23:03.454] [INFO] [ApplicationManager] Setting mouse visibility to False
+[2026-12-13 15:23:03.460] [INFO] [DownedIndicator] color: RGBA(0.000, 1.000, 0.000, 1.000)
+[2026-12-13 15:23:03.460] [INFO] [DownedIndicator] added player ring
+[2026-12-13 15:29:02.852] [INFO] [Player] Despawning Player (6)
+[2026-12-13 15:29:02.857] [INFO] [SoundModWorkshop] Local client disconnected; cleared handler state.
+[2026-12-13 15:29:02.861] [INFO] [ModManager] Removing mod 3798772890
+[2026-12-13 15:29:02.863] [INFO] [ModMenuHub] Load: read 1 lines from file
+[2026-12-13 15:29:02.863] [INFO] [ModMenuHub] Load: parsed 1 entries
+[2026-12-13 15:29:02.863] [INFO] [ModMenuHub] Save: wrote 1 entries to file
+[2026-12-13 15:29:02.864] [INFO] [ModMenuHub] RefreshFromSharedData: loaded 1 entries, isPrimary: True
+[2026-12-13 15:29:02.864] [INFO] [ModMenuHub] Refreshed mod buttons, count: 1
+[2026-12-13 15:29:02.864] [INFO] [ModMenuHub] Unregistered mod: PSLTrack
+[2026-12-13 15:29:02.867] [INFO] [ModMenuHub] Unregistered mod: PSL Minimap
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3764816187
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3501446576
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3669628907
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3709814576
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3765045334
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3574183948
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3578502215
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3800009738
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3566470321
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3791164153
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3785546857
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3791535046
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3508833226
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3557657415
+[2026-12-13 15:29:02.896] [INFO] [ModManager] Removing mod 3561076649
+[2026-12-13 15:29:02.897] [INFO] [oomtm450_stats] Disabling...
+[2026-12-13 15:29:02.897] [INFO] [oomtm450_stats] Unsubscribing from events.
+[2026-12-13 15:29:02.918] [INFO] [oomtm450_stats] Disabled.
+[2026-12-13 15:29:02.918] [INFO] [ModManager] Removing mod 3498476517
+[2026-12-13 15:29:02.918] [INFO] [ModManager] Removing mod 3745510574
+[2026-12-13 15:29:02.918] [INFO] [ModManager] Removing mod 3517750838
+[2026-12-13 15:29:02.918] [INFO] [ModManager] Removing mod 3498643565
+[2026-12-13 15:29:02.918] [INFO] [ModManager] Removing mod 3637659068
+[2026-12-13 15:29:02.918] [INFO] [ModManager] Removing mod 3650944968
+[2026-12-13 15:29:02.918] [INFO] [DownedIndicator] Disabling...
+[2026-12-13 15:29:02.926] [INFO] [DownedIndicator] Disabled! Goodbye!
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3630067097
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3731590319
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3515055873
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3617558408
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3735665174
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3748518702
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3742515918
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3638120869
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3647798751
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3701929577
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3689734278
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3724502426
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3574337071
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3713013621
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3675882707
+[2026-12-13 15:29:02.926] [INFO] [ModManager] Removing mod 3544923970
+[2026-12-13 15:29:02.931] [INFO] [SoundModWorkshop] Disabled.
+[2026-12-13 15:29:02.931] [INFO] [ModManager] Removing mod 3531395717
+[2026-12-13 15:29:02.931] [INFO] [ModManager] Removing mod 3670938826
+[2026-12-13 15:29:02.931] [INFO] [ModManager] Removing mod 3693646900
+[2026-12-13 15:29:02.931] [INFO] [ModManager] Removing mod 3640385776
+[2026-12-13 15:29:02.931] [INFO] [ModManager] Removing mod 3646785422
+[2026-12-13 15:29:03.038] [INFO] [MaxPractice] Disabled
+[2026-12-13 15:29:03.038] [INFO] [ModManager] Removing mod 3510279949
+[2026-12-13 15:29:03.038] [INFO] [ModManager] Removing mod 3495059812
+[2026-12-13 15:29:03.038] [INFO] [ModManager] Removing mod 3739777757
+[2026-12-13 15:29:03.038] [INFO] [ModManager] Removing mod 3543744568
+[2026-12-13 15:29:03.038] [INFO] [ModManager] Removing mod 3738694852
+[2026-12-13 15:29:03.038] [INFO] [ModManager] Removing mod 3497550964
+[2026-12-13 15:29:03.038] [INFO] [ToasterReskinLoader] Disabling...
+[2026-12-13 15:29:03.042] [INFO] [ToasterReskinLoader] BetterFriendsList disabled.
+[2026-12-13 15:29:03.042] [INFO] [ToasterReskinLoader] FriendsBoard disabled.
+[2026-12-13 15:29:03.044] [INFO] [ToasterReskinLoader] ProbePing disabled.
+[2026-12-13 15:29:03.046] [INFO] [ToasterReskinLoader] [VanillaUIRetheme] Disabled
+[2026-12-13 15:29:03.046] [INFO] [ToasterReskinLoader] [AnnouncementHideGuard] Disabled
+[2026-12-13 15:29:03.177] [INFO] [ToasterReskinLoader] Disabled! Goodbye!
+[2026-12-13 15:29:03.178] [INFO] [ModManager] Removing mod 3673692112
+[2026-12-13 15:29:03.178] [INFO] [ModManager] Removing mod 3751991600
+[2026-12-13 15:29:03.178] [INFO] [ModManager] Removing plugin Prefix
+[2026-12-13 15:29:03.178] [INFO] [ModManager] Removing plugin PuckCosmetics
+[2026-12-13 15:29:03.207] [INFO] [SocketIOBackendTransport] WebSocket disconnection started
+[2026-12-13 15:29:03.211] [INFO] [CameraManager] Disabling camera of type Player
+[2026-12-13 15:29:03.226] [INFO] [MousePollingRateHarmonyPatch] Removing patches
+[2026-12-13 15:29:03.237] [INFO] [InputManager] Saved 30 key binds: {
+  "Move Forward": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/w",
+    "Interactions": ""
+  },
+  "Move Backward": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/s",
+    "Interactions": ""
+  },
+  "Turn Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/a",
+    "Interactions": ""
+  },
+  "Turn Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/d",
+    "Interactions": ""
+  },
+  "Blade Angle Up": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/scroll/up",
+    "Interactions": ""
+  },
+  "Blade Angle Down": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/scroll/down",
+    "Interactions": ""
+  },
+  "Slide": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/leftCtrl",
+    "Interactions": ""
+  },
+  "Sprint": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/leftShift",
+    "Interactions": ""
+  },
+  "Track": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/leftButton",
+    "Interactions": ""
+  },
+  "Look": {
+    "ModifierPath": "",
+    "Path": "\u003CMouse\u003E/rightButton",
+    "Interactions": ""
+  },
+  "Jump": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/space",
+    "Interactions": ""
+  },
+  "Stop": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f",
+    "Interactions": ""
+  },
+  "Twist Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/a",
+    "Interactions": "DoublePress"
+  },
+  "Twist Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/d",
+    "Interactions": "DoublePress"
+  },
+  "Dash Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/a",
+    "Interactions": "DoublePress"
+  },
+  "Dash Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/d",
+    "Interactions": "DoublePress"
+  },
+  "Extend Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/q",
+    "Interactions": ""
+  },
+  "Extend Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/e",
+    "Interactions": ""
+  },
+  "Lateral Left": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/q",
+    "Interactions": ""
+  },
+  "Lateral Right": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/e",
+    "Interactions": ""
+  },
+  "Talk": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/v",
+    "Interactions": ""
+  },
+  "All Chat": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/y",
+    "Interactions": ""
+  },
+  "Team Chat": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/u",
+    "Interactions": ""
+  },
+  "Position Select": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/p",
+    "Interactions": ""
+  },
+  "Scoreboard": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/tab",
+    "Interactions": ""
+  },
+  "Debug 1": {
+    "ModifierPath": null,
+    "Path": "\u003CKeyboard\u003E/f5",
+    "Interactions": ""
+  },
+  "Respawn Puck": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/r",
+    "Interactions": ""
+  },
+  "Use": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f",
+    "Interactions": ""
+  },
+  "Vote Yes": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f1",
+    "Interactions": ""
+  },
+  "Vote No": {
+    "ModifierPath": "",
+    "Path": "\u003CKeyboard\u003E/f2",
+    "Interactions": ""
+  }
+}
+[2026-12-13 15:29:03.249] [INFO] [VisualElementHarmonyPatch] Removing patches
+[2026-12-13 15:29:03.261] [INFO] [PatchManager] Unpatching took 10 ms
+[2026-12-13 15:29:03.261] [INFO] Repeated 3 more times within 1 s: [ModMenuHub] Refreshed mod buttons, count: 1
+[2026-12-13 15:29:03.261] [INFO] Repeated 3 more times within 1 s: [ModMenuHub] RefreshFromSharedData: loaded 1 entries, isPrimary: True
+[2026-12-13 15:29:03.261] [INFO] Repeated 1 more times within 1 s: [ModMenuHub] Save: wrote 1 entries to file
+[2026-12-13 15:29:03.261] [INFO] Repeated 5 more times within 1 s: [ModMenuHub] Load: parsed 1 entries
+[2026-12-13 15:29:03.261] [INFO] Repeated 5 more times within 1 s: [ModMenuHub] Load: read 1 lines from file

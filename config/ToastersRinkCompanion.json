@@ -1,0 +1,22 @@
+{
+  "spawnPuckKeybind": "\u003Ckeyboard\u003E/g",
+  "voteYesKeybind": "\u003Ckeyboard\u003E/f1",
+  "voteNoKeybind": "\u003Ckeyboard\u003E/f2",
+  "panelKeybind": "\u003Ckeyboard\u003E/f3",
+  "drillSaveKeybind": "\u003Ckeyboard\u003E/j",
+  "drillLoadKeybind": "\u003Ckeyboard\u003E/k",
+  "openCaseKeybind": "\u003Ckeyboard\u003E/o",
+  "puckBlockKeybind": "\u003Ckeyboard\u003E/b",
+  "pissKeybind": "\u003Ckeyboard\u003E/n",
+  "puckBlockColor": "FFDB33",
+  "lastOpenedCaseShorthand": "intro",
+  "showModifiersHUD": true,
+  "showMinimapObjects": true,
+  "showJuggleNotifications": true,
+  "hudPositionX": 0,
+  "hudPositionY": 95,
+  "votePositionX": 50,
+  "votePositionY": 85,
+  "favoriteModifiers": [],
+  "verboseMessageLogging": false
+}

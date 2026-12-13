@@ -1,0 +1,10 @@
+{
+  "Debug": false,
+  "ShowUI": true,
+  "PlayWhistle": true,
+  "UseDefaultNotificationSound": false,
+  "NotificationVolume": 1.0,
+  "UIOffsetX": 0.0,
+  "UIOffsetY": 80.0,
+  "UIWidth": 800.0
+}
